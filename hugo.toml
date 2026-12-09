@@ -216,6 +216,11 @@ enableRobotsTXT = true
   [markup.goldmark.renderer]
     unsafe = true
 
+# Garde les commentaires HTML au build --minify (verification de propriete par commentaire). Les notes des gabarits sont en commentaires Hugo, invisibles dans le HTML
+[minify]
+  [minify.tdewolff.html]
+    keepComments = true
+
 # Contenu FR a la racine de content/, contenu EN dans content/en/
 [module]
   [[module.mounts]]
