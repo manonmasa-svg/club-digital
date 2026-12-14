@@ -4,10 +4,17 @@ on:
   push:
     branches: ["main"]
   schedule:
-    # Publie les articles programmes. GitHub retarde souvent les crons de plusieurs heures :
-    # on multiplie les creneaux le matin (6 h a 11 h UTC), a des minutes peu demandees (17 et 43)
-    - cron: "5 6,7 * * *"
-    - cron: "17,43 6-11 * * *"
+    # Publie les articles programmes. GitHub lance ces taches avec un retard de 8 a 17 h
+    # (constate du 10/11 au 13/12/2026) et environ une seule execution par jour et par ligne :
+    # une ligne par creneau, reparties sur 24 h (heures UTC), a des minutes peu demandees
+    - cron: "11 0 * * *"
+    - cron: "23 3 * * *"
+    - cron: "37 5 * * *"
+    - cron: "47 6 * * *"
+    - cron: "13 9 * * *"
+    - cron: "41 13 * * *"
+    - cron: "19 16 * * *"
+    - cron: "53 19 * * *"
   workflow_dispatch:
 
 permissions:
