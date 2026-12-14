@@ -2,7 +2,7 @@
 title: "What is the best sales prospecting tool?"
 translationKey: "best-prospecting-tool"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-09T08:00:00+01:00
+lastmod: 2026-12-14T21:28:00+01:00
 description: "Best B2B sales prospecting tool: lemlist, La Growth Machine, Apollo and Waalaxy compared on pricing, channels and contact data."
 categories: ["Comparisons"]
 tags: ["prospecting", "sales prospecting tool", "cold email", "LinkedIn", "lemlist", "Waalaxy"]
@@ -130,7 +130,7 @@ Email prospecting in France follows the CNIL's rules. According to its page on e
 | Consumer (B2C) | Prior consent, through an unticked box |
 | All | Every email identifies the sender and allows easy unsubscribing |
 
-Contact data bought or found through a tool is still personal data. Its collection and retention must comply with the GDPR, as with the files in a CRM.
+Contact data bought or found through a tool is still personal data. Its collection and retention must comply with the GDPR, as with the files in a CRM. The full method, from the prospect list to the mandatory information, is covered in the guide to [B2B cold email and GDPR compliance]({{< relref "b2b-cold-email-gdpr.md" >}}).
 
 ## Comparative analysis: which prospecting tool for which team
 

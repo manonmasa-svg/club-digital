@@ -2,7 +2,7 @@
 title: "Quel est le meilleur outil d'emailing pour une PME ?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2026-12-14T21:28:00+01:00
 description: "Meilleurs outils d'emailing et d'automatisation pour PME : Brevo, Mailchimp, ActiveCampaign et MailerLite comparés sur les prix."
 categories: ["Comparatifs"]
 tags: ["emailing", "marketing automation", "comparatif", "PME", "newsletter"]
@@ -130,6 +130,8 @@ Quel que soit l'outil, les règles d'envoi restent les mêmes. Selon la [page de
 | Tous | Chaque envoi indique l'expéditeur et permet de se désinscrire simplement |
 
 La CNIL précise que l'acceptation de conditions générales d'utilisation ne suffit pas à recueillir le consentement. Les formulaires d'inscription proposés par les quatre outils doivent donc être configurés avec une case dédiée.
+
+Écrire à des professionnels qui ne sont pas inscrits relève d'une autre démarche, la [prospection par e-mail en B2B]({{< relref "prospection-email-b2b.md" >}}), avec ses propres règles d'information et d'opposition.
 
 Les comptes d'emailing donnent accès à toute la base de contacts. Les [bonnes pratiques de cybersécurité]({{< relref "cybersecurite-bonnes-pratiques-pme.md" >}}) s'y appliquent, à commencer par la double authentification et des mots de passe uniques.
 

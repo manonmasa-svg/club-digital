@@ -2,7 +2,7 @@
 title: "Quel est le meilleur outil de prospection ?"
 translationKey: "best-prospecting-tool"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-09T08:00:00+01:00
+lastmod: 2026-12-14T21:28:00+01:00
 description: "Meilleur outil de prospection B2B : lemlist, La Growth Machine, Apollo et Waalaxy comparés sur les prix, les canaux et les données."
 categories: ["Comparatifs"]
 tags: ["prospection", "outil de prospection", "cold email", "LinkedIn", "lemlist", "Waalaxy"]
@@ -130,7 +130,7 @@ La prospection par e-mail obéit aux règles de la CNIL. Selon sa page sur la pr
 | Particulier (B to C) | Consentement préalable, par une case non pré-cochée |
 | Tous | Chaque envoi indique l'expéditeur et permet de se désinscrire simplement |
 
-Les données de contact achetées ou trouvées par un outil restent des données personnelles. Leur collecte et leur conservation doivent respecter le RGPD, comme pour les fichiers d'un CRM.
+Les données de contact achetées ou trouvées par un outil restent des données personnelles. Leur collecte et leur conservation doivent respecter le RGPD, comme pour les fichiers d'un CRM. La méthode complète, du fichier aux mentions obligatoires, est détaillée dans le guide sur la [prospection par e-mail en B2B dans le respect du RGPD]({{< relref "prospection-email-b2b.md" >}}).
 
 ## Analyse comparative : quel outil de prospection selon l'équipe
 

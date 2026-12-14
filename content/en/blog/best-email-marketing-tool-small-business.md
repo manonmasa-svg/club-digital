@@ -2,7 +2,7 @@
 title: "What is the best email marketing tool for a small business?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2026-12-14T21:28:00+01:00
 description: "Best email marketing and automation tools for small businesses: Brevo, Mailchimp, ActiveCampaign and MailerLite compared on pricing."
 categories: ["Comparisons"]
 tags: ["email marketing", "marketing automation", "comparison", "small business", "newsletter"]
@@ -130,6 +130,8 @@ Whatever the tool, the sending rules stay the same. According to the [CNIL page 
 | Everyone | Each email identifies the sender and allows an easy unsubscribe |
 
 The CNIL states that accepting terms of use is not enough to obtain consent. The sign-up forms offered by the four tools must therefore be set up with a dedicated checkbox.
+
+Writing to professionals who have not subscribed is a different approach, [B2B cold email]({{< relref "b2b-cold-email-gdpr.md" >}}), with its own rules on information and the right to object.
 
 Email marketing accounts give access to the entire contact base. [Small business cybersecurity best practices]({{< relref "small-business-cybersecurity-best-practices.md" >}}) apply to them, starting with two-factor authentication and unique passwords.
 
