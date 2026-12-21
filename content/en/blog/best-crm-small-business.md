@@ -2,7 +2,7 @@
 title: "What is the best CRM for a small business?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-12-21T21:08:00+01:00
+lastmod: 2026-12-21T21:12:00+01:00
 description: "Best CRM for a small business in France: Axonaut, HubSpot, Pipedrive and Sellsy compared on price, commitment and invoicing."
 categories: ["Comparisons"]
 tags: ["CRM", "comparison", "small business", "sales software", "e-invoicing"]
@@ -122,9 +122,15 @@ The Standard Sales plan includes contact management, the SIRENE company director
 
 ## Who is it for? Recommendations by profile
 
-### Small business that wants a single management tool
+### Owner-manager or small business with one or two users
 
-For a small business that handles its own quotes, invoices and customer relationships, Axonaut is the most consistent choice among the four. A single subscription covers the CRM and e-invoicing, which avoids buying and connecting several tools.
+For a small business that handles its own quotes, invoices and customer relationships, Axonaut is the most consistent choice among the four. A single subscription covers the CRM, invoicing, e-invoicing and accounting, which avoids buying and connecting several tools. For one user, the cost is €97 excl. VAT per month with no commitment, or €58.20 excl. VAT per month with a 3-year commitment (price checked on 21 December 2026).
+
+### Small business with three or more users
+
+Since the price change seen in December 2026, each Axonaut user costs the same as the first. For 3 users, the bill reaches €291 excl. VAT per month with no commitment, or €174.60 excl. VAT per month with a 3-year commitment. This amount should be compared with the total of several subscriptions, since it includes invoicing and accounting.
+
+A team that only needs sales tracking can pay less with a dedicated CRM: according to the check of 28 October 2026, 3 Pipedrive Lite users cost €42 excl. VAT per month billed annually. Invoicing software then needs to be added, and the options are compared in [What is the best invoicing software in France?]({{< relref "best-invoicing-software-france.md" >}}).
 
 ### Freelancer or very small team getting started
 

@@ -2,7 +2,7 @@
 title: "Quel est le meilleur CRM pour une petite entreprise ?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-12-21T21:08:00+01:00
+lastmod: 2026-12-21T21:12:00+01:00
 description: "Meilleur CRM pour petite entreprise : Axonaut, HubSpot, Pipedrive et Sellsy comparés sur les prix, l'engagement et la facturation."
 categories: ["Comparatifs"]
 tags: ["CRM", "comparatif", "TPE", "logiciel commercial", "facture électronique"]
@@ -122,9 +122,15 @@ L'offre Standard Vente inclut la gestion des contacts, l'annuaire SIRENE, la vue
 
 ## Pour qui ? Les recommandations par profil
 
-### TPE qui veut un seul outil de gestion
+### Dirigeant seul ou TPE avec un ou deux utilisateurs
 
-Pour une petite entreprise qui gère elle-même ses devis, ses factures et sa relation client, Axonaut est le choix le plus cohérent parmi les quatre. Un seul abonnement couvre le CRM et la facture électronique, ce qui évite d'acheter et de connecter plusieurs logiciels.
+Pour une petite entreprise qui gère elle-même ses devis, ses factures et sa relation client, Axonaut est le choix le plus cohérent parmi les quatre. Un seul abonnement couvre le CRM, la facturation, la facture électronique et la comptabilité, ce qui évite d'acheter et de connecter plusieurs logiciels. Pour un utilisateur, il faut compter 97 € HT par mois sans engagement, ou 58,20 € HT par mois avec un engagement de 3 ans (tarif vérifié le 21 décembre 2026).
+
+### TPE de trois personnes ou plus
+
+Depuis le changement de tarif constaté en décembre 2026, chaque utilisateur Axonaut coûte le même prix que le premier. Pour 3 utilisateurs, la facture atteint 291 € HT par mois sans engagement, ou 174,60 € HT par mois avec un engagement de 3 ans. Ce montant reste à comparer avec la somme de plusieurs abonnements, puisqu'il inclut la facturation et la comptabilité.
+
+Une équipe qui n'a besoin que du suivi commercial peut payer moins cher avec un CRM dédié : d'après le relevé du 28 octobre 2026, 3 utilisateurs de Pipedrive Lite coûtent 42 € HT par mois en facturation annuelle. Il faut alors ajouter un logiciel de facturation, dont les offres sont comparées dans [Quel est le meilleur logiciel de facturation ?]({{< relref "meilleur-logiciel-de-facturation.md" >}}).
 
 ### Indépendant ou très petite équipe qui débute
 
