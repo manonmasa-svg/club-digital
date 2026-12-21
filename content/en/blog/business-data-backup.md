@@ -2,14 +2,14 @@
 title: "How should a business back up its data?"
 translationKey: "business-data-backup"
 date: 2026-12-21T08:00:00+01:00
-lastmod: 2026-12-21T08:00:00+01:00
+lastmod: 2026-12-21T20:40:00+01:00
 description: "Business data backup: the 3-2-1 rule, frequency, cloud or external drive, restore tests and a 7-step plan for small businesses."
 categories: ["Cybersecurity"]
 tags: ["backup", "business data", "3-2-1 rule", "ransomware", "ANSSI", "small business"]
 author: "thomas-durand"
 image: "/images/blog/sauvegarde-donnees-entreprise.jpg"
-imageAlt: "Open hard drive seen from the front, with its metal platter and read head, on a white background"
-imageCredit: "Photo: William Warby, Unsplash (cropped)"
+imageAlt: "Disconnected external hard drive next to a laptop on a light-coloured desk"
+imageCredit: "Photo: Siyuan Hu, Unsplash (cropped)"
 faq:
   - question: "How should a business back up its data?"
     answer: "ANSSI, the French cybersecurity agency, recommends identifying the data that is essential to the business, setting a frequency suited to the volume produced, combining an online backup with a disconnected one, then testing restores regularly. The benchmark is the 3-2-1 rule: 3 copies, on 2 different media, 1 of them offline. The CNIL, the French data protection authority, also advises keeping at least one backup at a geographically separate site."

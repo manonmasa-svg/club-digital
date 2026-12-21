@@ -2,14 +2,14 @@
 title: "Comment sauvegarder les données de son entreprise ?"
 translationKey: "business-data-backup"
 date: 2026-12-21T08:00:00+01:00
-lastmod: 2026-12-21T08:00:00+01:00
+lastmod: 2026-12-21T20:40:00+01:00
 description: "Sauvegarde des données d'entreprise : règle 3-2-1, fréquence, cloud ou disque externe, tests de restauration et plan en 7 étapes."
 categories: ["Cybersécurité"]
 tags: ["sauvegarde", "données d'entreprise", "règle 3-2-1", "rançongiciel", "ANSSI", "PME"]
 author: "thomas-durand"
 image: "/images/blog/sauvegarde-donnees-entreprise.jpg"
-imageAlt: "Disque dur ouvert vu de face, avec son plateau métallique et sa tête de lecture, sur fond blanc"
-imageCredit: "Photo : William Warby, Unsplash (recadrée)"
+imageAlt: "Disque dur externe déconnecté posé à côté d'un ordinateur portable, sur un bureau clair"
+imageCredit: "Photo : Siyuan Hu, Unsplash (recadrée)"
 faq:
   - question: "Comment sauvegarder les données de son entreprise ?"
     answer: "L'ANSSI recommande d'identifier les données essentielles à l'activité, de fixer une fréquence adaptée au volume produit, de combiner une sauvegarde en ligne et une sauvegarde déconnectée, puis de tester régulièrement la restauration. Le repère est la règle 3-2-1 : 3 copies, sur 2 supports différents, dont 1 hors ligne. La CNIL conseille aussi de garder au moins une sauvegarde sur un site géographiquement distinct."
