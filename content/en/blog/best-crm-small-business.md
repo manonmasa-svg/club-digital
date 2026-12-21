@@ -2,7 +2,7 @@
 title: "What is the best CRM for a small business?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2026-12-21T21:08:00+01:00
 description: "Best CRM for a small business in France: Axonaut, HubSpot, Pipedrive and Sellsy compared on price, commitment and invoicing."
 categories: ["Comparisons"]
 tags: ["CRM", "comparison", "small business", "sales software", "e-invoicing"]
@@ -26,7 +26,7 @@ readingTime: true
 
 > **In short:**
 > 1. Four CRMs for small businesses in France are compared based on their pricing pages checked on 28 October 2026: Axonaut, HubSpot, Pipedrive and Sellsy.
-> 2. Axonaut is the only one of the four to combine CRM, invoicing and accounting in a single price: €97 per month with no commitment for one user, then €30 per additional user, with discounts of 20 to 40% when paying 1 to 3 years in advance.
+> 2. Axonaut is the only one of the four to combine CRM, invoicing and accounting in a single price: €97 excl. VAT per user per month with no commitment, each additional user at the same price (price checked on 21 December 2026), with discounts of 20 to 40% for a 1 to 3-year commitment.
 > 3. HubSpot offers a free CRM for up to 2 users and 1,000 contacts, Pipedrive starts at €14 excl. VAT per user per month billed annually, and Sellsy Sales at €29 excl. VAT on annual payment with a 12-month commitment.
 > 4. Axonaut and Sellsy appear on the official list of approved e-invoicing platforms published by the French tax authority (DGFiP).
 
@@ -37,7 +37,7 @@ readingTime: true
 | Positioning | All-in-one management software for small and medium businesses | CRM with a free plan | Sales CRM focused on the pipeline | CRM and sales management, separate licences |
 | Free plan | No, 15-day trial | Yes, up to 2 users and 1,000 contacts | No, 14-day trial without a card | No, free trial offered |
 | Entry price checked | €97 per month billed monthly (1 user), €58.20 per month when paying 3 years | Starter from €15 per month per licence (promotional offer) | Lite, €14 excl. VAT per user per month billed annually | Standard, €29 excl. VAT per user per month annually (€35 monthly) |
-| Additional user | €30 per month billed monthly | Price per licence | Price per user | Price per user |
+| Additional user | Same price as the 1st (€97 excl. VAT monthly, as of 21/12/2026) | Price per licence | Price per user | Price per user |
 | Commitment | No commitment when billed monthly | Free with no commitment | Annual or monthly | 12 months |
 | Invoicing and accounting | Included | Not noted on the pages consulted | Not noted on the pages consulted | Separate Invoicing licence |
 | Approved platform (DGFiP list) | Yes | Not found | Not found | Yes |
@@ -73,9 +73,9 @@ Criteria specific to invoicing are covered in the guide to choosing [invoicing s
 
 ## Axonaut: the all-in-one CRM for small businesses
 
-Axonaut is French management software that brings together CRM, quotes and invoices, accounting, cash flow, expenses, stock management, projects, HR and ticketing. Its pricing page states that all these features are included in the subscription, with no per-module payment. Details are on [Axonaut's pricing page](https://axonaut.com/content/prix).
+Axonaut is French management software that brings together CRM, quotes and invoices, accounting, cash flow, expenses, stock management, projects, HR and ticketing. Its pricing page states that all these features are included in the subscription, with no per-module payment. Details are on [Axonaut's pricing page](https://axonaut.com/tarifs).
 
-The price depends only on the number of users. According to the check made on 28 October 2026, the small business plan (fewer than 10 employees) costs €97 per month billed monthly with no commitment, one user included, then €30 per month per additional user. The monthly price drops when paying in advance: €77.60 over 1 year, €67.90 over 2 years and €58.20 over 3 years. The page does not state whether these prices exclude VAT.
+The price depends only on the number of users. According to the pricing page checked on 21 December 2026 (updated by Axonaut on 2 December 2026), the small business plan (fewer than 10 employees) costs €97 excl. VAT per user per month with no commitment, and each additional user is charged the same price as the first. The monthly price per user drops with a commitment: €77.60 excl. VAT over 1 year, €67.90 excl. VAT over 2 years and €58.20 excl. VAT over 3 years. At the check on 28 October 2026, the page showed €30 per month per additional user.
 
 ### Axonaut's key features
 

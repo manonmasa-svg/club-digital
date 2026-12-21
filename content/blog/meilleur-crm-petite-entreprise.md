@@ -2,7 +2,7 @@
 title: "Quel est le meilleur CRM pour une petite entreprise ?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2026-12-21T21:08:00+01:00
 description: "Meilleur CRM pour petite entreprise : Axonaut, HubSpot, Pipedrive et Sellsy comparés sur les prix, l'engagement et la facturation."
 categories: ["Comparatifs"]
 tags: ["CRM", "comparatif", "TPE", "logiciel commercial", "facture électronique"]
@@ -26,7 +26,7 @@ readingTime: true
 
 > **En bref :**
 > 1. Quatre CRM pour petite entreprise sont comparés à partir de leurs pages de tarifs relevées le 28 octobre 2026 : Axonaut, HubSpot, Pipedrive et Sellsy.
-> 2. Axonaut est le seul des quatre à réunir CRM, facturation et comptabilité dans un prix unique : 97 € par mois sans engagement pour un utilisateur, puis 30 € par utilisateur supplémentaire, avec des remises de 20 à 40 % en payant 1 à 3 ans d'avance.
+> 2. Axonaut est le seul des quatre à réunir CRM, facturation et comptabilité dans un prix unique : 97 € HT par mois et par utilisateur sans engagement, chaque utilisateur supplémentaire au même prix (tarif vérifié le 21 décembre 2026), avec des remises de 20 à 40 % en s'engageant sur 1 à 3 ans.
 > 3. HubSpot propose un CRM gratuit jusqu'à 2 utilisateurs et 1 000 contacts, Pipedrive démarre à 14 € HT par utilisateur et par mois en annuel, et Sellsy Vente à 29 € HT en paiement annuel, avec un engagement de 12 mois.
 > 4. Axonaut et Sellsy figurent dans la liste officielle des plateformes agréées pour la facture électronique publiée par la DGFiP.
 
@@ -37,7 +37,7 @@ readingTime: true
 | Positionnement | Logiciel de gestion tout-en-un pour TPE et PME | CRM avec offre gratuite | CRM commercial centré sur le pipeline | CRM et gestion commerciale, licences séparées |
 | Offre gratuite | Non, essai de 15 jours | Oui, jusqu'à 2 utilisateurs et 1 000 contacts | Non, essai de 14 jours sans carte | Non, essai gratuit proposé |
 | Prix d'entrée relevé | 97 € par mois en mensuel (1 utilisateur), 58,20 € par mois en payant 3 ans | Starter dès 15 € par mois et par licence (offre promotionnelle) | Lite, 14 € HT par utilisateur et par mois en annuel | Standard, 29 € HT par utilisateur et par mois en annuel (35 € en mensuel) |
-| Utilisateur supplémentaire | 30 € par mois en mensuel | Prix par licence | Prix par utilisateur | Prix par utilisateur |
+| Utilisateur supplémentaire | Même prix que le 1er (97 € HT en mensuel, au 21/12/2026) | Prix par licence | Prix par utilisateur | Prix par utilisateur |
 | Engagement | Sans engagement en mensuel | Gratuit sans engagement | Annuel ou mensuel | 12 mois |
 | Facturation et comptabilité | Incluses | Non relevé sur les pages consultées | Non relevé sur les pages consultées | Licence Facturation séparée |
 | Plateforme agréée (liste DGFiP) | Oui | Non trouvé | Non trouvé | Oui |
@@ -73,9 +73,9 @@ Les critères propres à la facturation sont détaillés dans le guide pour choi
 
 ## Axonaut : le CRM tout-en-un pour TPE
 
-Axonaut est un logiciel de gestion français qui réunit le CRM, les devis et factures, la comptabilité, la trésorerie, les dépenses, la gestion de stock, les projets, les RH et le ticketing. Sa page de tarifs indique que toutes ces fonctions sont incluses dans l'abonnement, sans paiement au module. Le détail figure sur la [page de tarifs d'Axonaut](https://axonaut.com/content/prix).
+Axonaut est un logiciel de gestion français qui réunit le CRM, les devis et factures, la comptabilité, la trésorerie, les dépenses, la gestion de stock, les projets, les RH et le ticketing. Sa page de tarifs indique que toutes ces fonctions sont incluses dans l'abonnement, sans paiement au module. Le détail figure sur la [page de tarifs d'Axonaut](https://axonaut.com/tarifs).
 
-Le prix dépend uniquement du nombre d'utilisateurs. D'après le relevé du 28 octobre 2026, l'offre TPE (moins de 10 salariés) coûte 97 € par mois en paiement mensuel sans engagement, un utilisateur compris, puis 30 € par mois par utilisateur supplémentaire. Le prix mensuel descend avec un paiement d'avance : 77,60 € sur 1 an, 67,90 € sur 2 ans et 58,20 € sur 3 ans. La page n'indique pas si ces prix sont hors taxes.
+Le prix dépend uniquement du nombre d'utilisateurs. D'après la page de tarifs vérifiée le 21 décembre 2026 (mise à jour par Axonaut le 2 décembre 2026), l'offre TPE (moins de 10 salariés) coûte 97 € HT par mois et par utilisateur sans engagement, et chaque utilisateur supplémentaire est facturé au même prix que le premier. Le prix mensuel par utilisateur descend avec un engagement : 77,60 € HT sur 1 an, 67,90 € HT sur 2 ans et 58,20 € HT sur 3 ans. Lors du relevé du 28 octobre 2026, la page indiquait 30 € par mois par utilisateur supplémentaire.
 
 ### Les caractéristiques clés d'Axonaut
 
