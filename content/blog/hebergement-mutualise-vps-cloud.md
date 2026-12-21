@@ -2,7 +2,7 @@
 title: "Hébergement web : mutualisé, VPS, dédié ou cloud ?"
 translationKey: "web-hosting-types"
 date: 2026-10-18
-lastmod: 2026-10-27
+lastmod: 2026-12-21T21:17:00+01:00
 description: "Hébergement web mutualisé, VPS, serveur dédié ou cloud : différences, avantages, limites et critères pour choisir la bonne formule."
 categories: ["Cloud et Hébergement"]
 tags: ["hébergement web", "VPS", "cloud", "serveur dédié", "site internet"]
@@ -95,7 +95,7 @@ Changer d'hébergeur ou de formule est une opération courante. Elle suit géné
 
 La sécurité d'un site dépend en partie de l'hébergeur et en partie de son administrateur : les [bonnes pratiques de cybersécurité]({{< relref "cybersecurite-bonnes-pratiques-pme.md" >}}) restent indispensables. Un serveur peut aussi servir à [automatiser les tâches répétitives]({{< relref "automatiser-taches-repetitives.md" >}}) via des scripts planifiés, et les [outils de collaboration]({{< relref "outils-de-collaboration-equipe.md" >}}) en ligne reposent eux-mêmes sur des infrastructures cloud.
 
-Quelle que soit la formule, un certificat HTTPS, des mises à jour régulières du CMS et de ses extensions, ainsi que des sauvegardes testées restent la base d'une exploitation sereine.
+Quelle que soit la formule, un certificat HTTPS, des mises à jour régulières du CMS et de ses extensions, ainsi que des sauvegardes testées restent la base d'une exploitation sereine. Les sauvegardes de l'hébergeur ne dispensent pas de garder sa propre copie, comme l'explique le guide sur la [sauvegarde des données d'entreprise]({{< relref "sauvegarde-donnees-entreprise.md" >}}).
 
 ## Questions fréquentes
 

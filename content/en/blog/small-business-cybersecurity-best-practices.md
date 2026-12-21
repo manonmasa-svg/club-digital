@@ -2,7 +2,7 @@
 title: "Cybersecurity best practices for small businesses"
 translationKey: "small-business-cybersecurity"
 date: 2026-10-18
-lastmod: 2026-10-27
+lastmod: 2026-12-21T21:17:00+01:00
 description: "Small business cybersecurity: two-factor authentication, updates, backups, staff awareness and how to respond to an incident."
 categories: ["Cybersecurity"]
 tags: ["cybersecurity", "backup", "passwords", "phishing", "small business"]
@@ -66,6 +66,8 @@ A few questions help check the setup:
 2. How often, and how many versions are kept?
 3. Who knows how to restore a backup, and how long does it take?
 4. Was the last restore test carried out within the past few months?
+
+The full method, from choosing which data to back up to testing restores, is covered in the guide [How should a business back up its data?]({{< relref "business-data-backup.md" >}}).
 
 ## Training and preparing the team
 

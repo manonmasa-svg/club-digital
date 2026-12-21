@@ -2,7 +2,7 @@
 title: "Web hosting: shared, VPS, dedicated or cloud?"
 translationKey: "web-hosting-types"
 date: 2026-10-18
-lastmod: 2026-10-27
+lastmod: 2026-12-21T21:17:00+01:00
 description: "Shared web hosting, VPS, dedicated server or cloud: differences, benefits, limits and criteria for choosing the right option."
 categories: ["Cloud and Hosting"]
 tags: ["web hosting", "VPS", "cloud", "dedicated server", "website"]
@@ -95,7 +95,7 @@ Changing host or plan is a common operation. It usually follows these steps:
 
 A site's security depends partly on the host and partly on its administrator: [cybersecurity best practices]({{< relref "small-business-cybersecurity-best-practices.md" >}}) remain essential. A server can also be used to [automate repetitive tasks]({{< relref "automate-repetitive-tasks.md" >}}) through scheduled scripts, and online [collaboration tools]({{< relref "team-collaboration-tools.md" >}}) themselves run on cloud infrastructure.
 
-Whatever the option, an HTTPS certificate, regular updates of the CMS and its extensions, and tested backups remain the foundation of smooth operations.
+Whatever the option, an HTTPS certificate, regular updates of the CMS and its extensions, and tested backups remain the foundation of smooth operations. A host's backups do not replace keeping your own copy, as explained in the guide to [business data backup]({{< relref "business-data-backup.md" >}}).
 
 ## Frequently asked questions
 

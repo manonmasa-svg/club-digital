@@ -2,7 +2,7 @@
 title: "Cybersécurité : les bonnes pratiques pour une TPE ou une PME"
 translationKey: "small-business-cybersecurity"
 date: 2026-10-18
-lastmod: 2026-10-27
+lastmod: 2026-12-21T21:17:00+01:00
 description: "Cybersécurité en TPE et PME : authentification à deux facteurs, mises à jour, sauvegardes, sensibilisation et réaction en cas d'incident."
 categories: ["Cybersécurité"]
 tags: ["cybersécurité", "sauvegarde", "mots de passe", "hameçonnage", "PME"]
@@ -66,6 +66,8 @@ Quelques questions aident à vérifier le dispositif :
 2. À quelle fréquence, et combien de versions sont conservées ?
 3. Qui sait restaurer une sauvegarde, et en combien de temps ?
 4. Le dernier test de restauration date-t-il de moins de quelques mois ?
+
+La méthode complète, du choix des données au test de restauration, est détaillée dans le guide [Comment sauvegarder les données de son entreprise ?]({{< relref "sauvegarde-donnees-entreprise.md" >}}).
 
 ## Former et préparer l'équipe
 
