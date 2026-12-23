@@ -2,7 +2,7 @@
 title: "What is the best email marketing tool for a small business?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-12-23T23:35:46+01:00
+lastmod: 2026-12-23T23:39:07+01:00
 description: "Best email marketing and automation tools for small businesses: Brevo, Mailchimp, ActiveCampaign and MailerLite compared on pricing."
 categories: ["Comparisons"]
 tags: ["email marketing", "marketing automation", "comparison", "small business", "newsletter"]
@@ -153,6 +153,7 @@ The free plan is limited to 3 active automations of up to 5 steps. MailerLite su
 | Very advanced workflows (predictive sending, conditional content) | ActiveCampaign | Features reserved for Pro, at €79 per month billed annually |
 | Simple small newsletter, several users | MailerLite | Comfort at €11 per month with 3 users |
 | Brand recognition and integration ecosystem | Mailchimp | More than 300 integrations listed on the pricing page |
+| Free plan shared by a whole team | Sequenzy (sponsored) | Unlimited team members and contacts, 2,500 emails per month; free plans are limited to 1 user at Brevo and Mailchimp, 2 at MailerLite (Sequenzy and Mailchimp checked on 23 December 2026) |
 
 ## GDPR: the email marketing rules a small business must follow in France
 
