@@ -2,7 +2,7 @@
 title: "What is the best email marketing tool for a small business?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-12-14T21:28:00+01:00
+lastmod: 2026-12-23T23:25:21+01:00
 description: "Best email marketing and automation tools for small businesses: Brevo, Mailchimp, ActiveCampaign and MailerLite compared on pricing."
 categories: ["Comparisons"]
 tags: ["email marketing", "marketing automation", "comparison", "small business", "newsletter"]
@@ -106,6 +106,40 @@ MailerLite shows prices in euros for 500 subscribers: Comfort at €11 per month
 Comfort includes 5,000 emails per month, 50 active automations and 3 users. Power moves to unlimited emails, automations and users. On its pricing page, MailerLite states that its data storage centre is located in the European Union and is ISO 27001 certified.
 
 The free plan is limited to 3 active automations of up to 5 steps. MailerLite suits a small list well, but the bill grows with the number of subscribers.
+
+### Sequenzy (sponsored)
+
+*Sponsored entry: Sequenzy paid to appear here, and this presentation is based on text supplied by the vendor. It is not part of the comparison above and does not affect the recommendations on this page. Prices and features were checked on Sequenzy's website on 23 December 2026.*
+
+**Best for:** SaaS, ecommerce and creator businesses that want AI to write and run their email marketing.
+
+**Rating:** 4.9/5 on G2 (13 reviews), as displayed on Sequenzy's website.
+
+<a href="https://www.sequenzy.com" rel="sponsored noopener" target="_blank">Sequenzy</a> is an AI-native email marketing platform. Enter your website and it drafts on-brand campaigns and automated sequences, and nothing is sent until you approve it. Flows run on signups, product events and billing or order events from Stripe and Shopify, so a trial user who never activates gets a different path from one who upgrades, and revenue attribution shows which email earned each payment.
+
+**Key features**
+
+- AI writer that drafts campaigns and multi-step sequences from your website, in your brand voice
+- Automations triggered by signups, app events, tags, segment changes, Stripe billing events and Shopify orders, including abandoned carts
+- Campaigns, automations and transactional email (API or SMTP) in one account
+- Revenue attribution that credits each payment to the email that earned it
+- Remote MCP server, CLI and REST API, so AI assistants such as Claude, ChatGPT or Cursor can work inside the account
+
+**Pros**
+
+- Nearly every feature on every plan, including the free plan (footer removal and dedicated IPs require a paid plan)
+- Priced by emails sent, with unlimited contacts
+- Built-in AI writing and AI agent access instead of a paid add-on
+
+**Cons**
+
+- Newer platform with fewer reviews than the established tools
+- Free plan emails carry a small Sequenzy footer
+- Lighter ecommerce merchandising and predictive analytics than Klaviyo
+
+**Pricing:** free plan up to 2,500 emails per month with unlimited contacts; paid plans from $19 per month for 15,000 emails.
+
+**Website:** <a href="https://www.sequenzy.com" rel="sponsored noopener" target="_blank">sequenzy.com</a>
 
 ### Summary of the differences
 
