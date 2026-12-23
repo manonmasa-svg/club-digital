@@ -2,14 +2,14 @@
 title: "How do you chase an unpaid invoice in France?"
 translationKey: "chase-unpaid-invoice"
 date: 2026-12-23T08:00:00+01:00
-lastmod: 2026-12-23T08:00:00+01:00
+lastmod: 2026-12-23T23:09:00+01:00
 description: "Chasing an unpaid invoice in France: timeline, email templates, late fees, formal notice and the judge-free procedure of December 2026."
 categories: ["Invoicing and Accounting"]
 tags: ["unpaid invoice", "payment reminder", "formal notice", "late payment penalties", "order for payment", "debt collection"]
 author: "sophie-martin"
 image: "/images/blog/relance-facture-impayee.jpg"
-imageAlt: "Closed orange and kraft envelopes lined up diagonally on a black background"
-imageCredit: "Photo: Kelly Sikkema, Unsplash (cropped)"
+imageAlt: "Two people reviewing printed documents on a grey desk, next to a pen and a smartphone"
+imageCredit: "Photo: Olena Kholina, Unsplash (cropped)"
 faq:
   - question: "How do you chase an unpaid invoice in France?"
     answer: "Chasing is done in steps: a polite email reminder as soon as the delay is noticed, a phone call, a firm reminder that states the penalties, then a formal notice sent by registered letter with acknowledgement of receipt. Between businesses, late payment penalties and the €40 fixed compensation apply without waiting for these reminders. If nothing moves, a commissaire de justice (enforcement officer) or the court can be brought in."

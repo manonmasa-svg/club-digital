@@ -2,14 +2,14 @@
 title: "Comment relancer une facture impayée ?"
 translationKey: "chase-unpaid-invoice"
 date: 2026-12-23T08:00:00+01:00
-lastmod: 2026-12-23T08:00:00+01:00
+lastmod: 2026-12-23T23:09:00+01:00
 description: "Relance de facture impayée : calendrier, modèles d'e-mails, pénalités, mise en demeure et nouvelle procédure sans juge de décembre 2026."
 categories: ["Facturation et Comptabilité"]
 tags: ["facture impayée", "relance client", "mise en demeure", "pénalités de retard", "injonction de payer", "recouvrement"]
 author: "sophie-martin"
 image: "/images/blog/relance-facture-impayee.jpg"
-imageAlt: "Enveloppes orange et kraft fermées, alignées en diagonale sur un fond noir"
-imageCredit: "Photo : Kelly Sikkema, Unsplash (recadrée)"
+imageAlt: "Deux personnes examinant des documents imprimés sur un bureau gris, à côté d'un stylo et d'un smartphone"
+imageCredit: "Photo : Olena Kholina, Unsplash (recadrée)"
 faq:
   - question: "Comment relancer une facture impayée ?"
     answer: "La relance se fait par étapes : un rappel courtois par e-mail dès le retard constaté, un appel téléphonique, une relance ferme qui chiffre les pénalités, puis une mise en demeure par lettre recommandée avec avis de réception. Entre professionnels, les pénalités de retard et l'indemnité forfaitaire de 40 € s'appliquent sans attendre ces relances. Si rien ne bouge, un commissaire de justice ou le tribunal peut être saisi."
