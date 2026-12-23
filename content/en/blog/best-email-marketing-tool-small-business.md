@@ -2,7 +2,7 @@
 title: "What is the best email marketing tool for a small business?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-12-23T23:25:21+01:00
+lastmod: 2026-12-23T23:29:07+01:00
 description: "Best email marketing and automation tools for small businesses: Brevo, Mailchimp, ActiveCampaign and MailerLite compared on pricing."
 categories: ["Comparisons"]
 tags: ["email marketing", "marketing automation", "comparison", "small business", "newsletter"]
@@ -23,6 +23,8 @@ faq:
     answer: "According to the CNIL, the French data protection authority, email marketing to consumers requires their prior consent, unless they are already customers and the products offered are similar. Business recipients must be informed and able to object. Every email must allow recipients to unsubscribe easily."
 readingTime: true
 ---
+
+*This article contains a sponsored placement.*
 
 > **In short:**
 > 1. Four email marketing and automation tools for small businesses are compared using their pricing pages checked on 9 November 2026: Brevo, Mailchimp, ActiveCampaign and MailerLite.
@@ -107,9 +109,9 @@ Comfort includes 5,000 emails per month, 50 active automations and 3 users. Powe
 
 The free plan is limited to 3 active automations of up to 5 steps. MailerLite suits a small list well, but the bill grows with the number of subscribers.
 
-### Sequenzy (sponsored)
+### Sequenzy
 
-*Sponsored entry: Sequenzy paid to appear here, and this presentation is based on text supplied by the vendor. It is not part of the comparison above and does not affect the recommendations on this page. Prices and features were checked on Sequenzy's website on 23 December 2026.*
+<small id="sequenzy-sponsored">Sponsored</small>
 
 **Best for:** SaaS, ecommerce and creator businesses that want AI to write and run their email marketing.
 
@@ -137,7 +139,7 @@ The free plan is limited to 3 active automations of up to 5 steps. MailerLite su
 - Free plan emails carry a small Sequenzy footer
 - Lighter ecommerce merchandising and predictive analytics than Klaviyo
 
-**Pricing:** free plan up to 2,500 emails per month with unlimited contacts; paid plans from $19 per month for 15,000 emails.
+**Pricing:** free plan up to 2,500 emails per month with unlimited contacts; paid plans from $19 per month for 15,000 emails (checked on 23 December 2026).
 
 **Website:** <a href="https://www.sequenzy.com" rel="sponsored noopener" target="_blank">sequenzy.com</a>
 
