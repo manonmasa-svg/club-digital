@@ -2,7 +2,7 @@
 title: "Comment utiliser ChatGPT au travail en respectant le RGPD ?"
 translationKey: "chatgpt-at-work-gdpr"
 date: 2026-12-01T08:00:00+01:00
-lastmod: 2026-12-01T08:00:00+01:00
+lastmod: 2026-12-28T14:10:00+01:00
 description: "ChatGPT en entreprise et RGPD : données à ne pas saisir, réglages, offres Business, charte interne et recommandations de la CNIL."
 categories: ["IA et Automatisation"]
 tags: ["ChatGPT", "RGPD", "IA générative", "CNIL", "données personnelles"]
@@ -20,7 +20,7 @@ faq:
   - question: "ChatGPT est-il conforme au RGPD ?"
     answer: "La conformité ne dépend pas seulement de l'outil, mais de l'usage qu'en fait l'entreprise. OpenAI indique que, pour les utilisateurs de l'Espace économique européen, le responsable de traitement des services grand public est OpenAI Ireland Limited, sous le contrôle de l'autorité irlandaise de protection des données, et que des données sont traitées hors de l'Europe, notamment aux États-Unis. L'entreprise utilisatrice reste responsable de ce que ses salariés saisissent et doit encadrer cet usage."
   - question: "Une entreprise doit-elle former ses salariés à l'IA ?"
-    answer: "Oui. L'article 4 du règlement européen sur l'IA (AI Act) s'applique depuis le 2 février 2025 : les fournisseurs et les déployeurs de systèmes d'IA, ce qui inclut une entreprise qui fait utiliser un outil d'IA à son personnel, doivent prendre des mesures pour assurer un niveau suffisant de maîtrise de l'IA. La CNIL recommande aussi de former et de sensibiliser les utilisateurs avant de leur ouvrir l'accès."
+    answer: "Elle doit au moins prendre des mesures en ce sens. L'article 4 du règlement européen sur l'IA (AI Act) s'applique depuis le 2 février 2025 : les fournisseurs et les déployeurs de systèmes d'IA, ce qui inclut une entreprise qui fait utiliser un outil d'IA à son personnel, doivent prendre des mesures pour favoriser la maîtrise de l'IA par leur personnel. Depuis sa modification en juillet 2026, le texte précise qu'il n'oblige pas à garantir un niveau précis pour chaque personne. La CNIL recommande aussi de former et de sensibiliser les utilisateurs avant de leur ouvrir l'accès."
 readingTime: true
 ---
 
@@ -28,7 +28,7 @@ readingTime: true
 > 1. Selon la CNIL, aucune donnée personnelle ni information confidentielle ne doit être saisie dans un service d'IA générative grand public, et les comptes créés avec des adresses personnelles sont à éviter.
 > 2. Selon OpenAI (pages consultées le 30 novembre 2026), les conversations des comptes Free, Plus et Pro peuvent servir à entraîner les modèles par défaut, alors que les données de ChatGPT Business, Enterprise, Edu et de l'API en sont exclues par défaut.
 > 3. Pour les utilisateurs européens des services grand public, le responsable de traitement est OpenAI Ireland Limited, et des données sont traitées hors de l'Europe, notamment aux États-Unis.
-> 4. La CNIL recommande une charte interne, la formation des utilisateurs, l'association du DPO et une analyse d'impact si nécessaire. Depuis le 2 février 2025, l'AI Act impose aussi un niveau suffisant de maîtrise de l'IA au personnel.
+> 4. La CNIL recommande une charte interne, la formation des utilisateurs, l'association du DPO et une analyse d'impact si nécessaire. Depuis le 2 février 2025, l'AI Act impose aussi des mesures en faveur de la maîtrise de l'IA par le personnel.
 
 ## Pourquoi utiliser ChatGPT au travail pose une question de RGPD
 
@@ -122,11 +122,11 @@ Le **RGPD** s'applique dès que des données personnelles passent par l'outil. P
 
 La CNIL recommande d'associer le délégué à la protection des données (DPO), en lien avec le responsable de la sécurité des systèmes d'information. Elle conseille aussi de prévoir un point de contact pour signaler les problèmes et des contrôles réguliers. Les mesures de sécurité de base restent valables, comme le rappellent les [bonnes pratiques de cybersécurité pour une PME]({{< relref "cybersecurite-bonnes-pratiques-pme.md" >}}).
 
-### Former les salariés : une obligation de l'AI Act
+### Former les salariés : ce que demande l'AI Act
 
-Le règlement européen sur l'intelligence artificielle (AI Act, règlement 2024/1689) est entré en vigueur le 1er août 2024. Son article 4 s'applique depuis le 2 février 2025 : les fournisseurs et les déployeurs de systèmes d'IA doivent prendre des mesures pour assurer, dans la mesure du possible, un niveau suffisant de maîtrise de l'IA à leur personnel.
+Le règlement européen sur l'intelligence artificielle (AI Act, règlement 2024/1689) est entré en vigueur le 1er août 2024. Son article 4 s'applique depuis le 2 février 2025 et a été modifié en juillet 2026. Dans la [version en vigueur](https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-4), consultée le 28 décembre 2026, les fournisseurs et les déployeurs de systèmes d'IA prennent des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel. Ils ne sont pas tenus de garantir un niveau précis pour chaque personne.
 
-Une entreprise qui met ChatGPT à disposition de ses équipes doit donc les former à son fonctionnement et à ses limites. La CNIL va dans le même sens et évoque par exemple des formations obligatoires avant l'ouverture de l'accès.
+Une entreprise qui met ChatGPT à disposition de ses équipes doit donc prendre des mesures en ce sens. La plus directe consiste à les former à son fonctionnement et à ses limites. La CNIL va dans le même sens et évoque par exemple des formations obligatoires avant l'ouverture de l'accès.
 
 ## La méthode en 7 étapes pour déployer ChatGPT dans une PME
 
@@ -173,6 +173,6 @@ La conformité ne dépend pas seulement de l'outil, mais de l'usage qu'en fait l
 <details>
 <summary>Une entreprise doit-elle former ses salariés à l'IA ?</summary>
 
-Oui. L'article 4 du règlement européen sur l'IA (AI Act) s'applique depuis le 2 février 2025 : les fournisseurs et les déployeurs de systèmes d'IA, ce qui inclut une entreprise qui fait utiliser un outil d'IA à son personnel, doivent prendre des mesures pour assurer un niveau suffisant de maîtrise de l'IA. La CNIL recommande aussi de former et de sensibiliser les utilisateurs avant de leur ouvrir l'accès.
+Elle doit au moins prendre des mesures en ce sens. L'article 4 du règlement européen sur l'IA (AI Act) s'applique depuis le 2 février 2025 : les fournisseurs et les déployeurs de systèmes d'IA, ce qui inclut une entreprise qui fait utiliser un outil d'IA à son personnel, doivent prendre des mesures pour favoriser la maîtrise de l'IA par leur personnel. Depuis sa modification en juillet 2026, le texte précise qu'il n'oblige pas à garantir un niveau précis pour chaque personne. La CNIL recommande aussi de former et de sensibiliser les utilisateurs avant de leur ouvrir l'accès.
 
 </details>

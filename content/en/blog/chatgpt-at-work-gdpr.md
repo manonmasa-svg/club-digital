@@ -2,7 +2,7 @@
 title: "How to use ChatGPT at work and comply with GDPR?"
 translationKey: "chatgpt-at-work-gdpr"
 date: 2026-12-01T08:00:00+01:00
-lastmod: 2026-12-01T08:00:00+01:00
+lastmod: 2026-12-28T14:10:00+01:00
 description: "ChatGPT at work and GDPR: data never to enter, settings, Business plans, internal AI policy and the French CNIL's recommendations."
 categories: ["AI and Automation"]
 tags: ["ChatGPT", "GDPR", "generative AI", "CNIL", "personal data"]
@@ -20,7 +20,7 @@ faq:
   - question: "Is ChatGPT GDPR compliant?"
     answer: "Compliance does not depend on the tool alone but on how the business uses it. OpenAI states that, for users in the European Economic Area, the controller for its consumer services is OpenAI Ireland Limited, supervised by the Irish Data Protection Commission, and that data is processed outside Europe, including in the United States. The business using it remains responsible for what its staff enter and must set rules for that use."
   - question: "Do businesses have to train staff on AI?"
-    answer: "Yes. Article 4 of the EU AI Act has applied since 2 February 2025: providers and deployers of AI systems, which includes a business that has its staff use an AI tool, must take measures to ensure a sufficient level of AI literacy. The CNIL also recommends training and raising awareness among users before giving them access."
+    answer: "It must at least take measures to that end. Article 4 of the EU AI Act has applied since 2 February 2025: providers and deployers of AI systems, which includes a business that has its staff use an AI tool, must take measures to support the AI literacy of their staff. Since it was amended in July 2026, the text specifies that it does not require a guaranteed level for each individual. The CNIL also recommends training and raising awareness among users before giving them access."
 readingTime: true
 ---
 
@@ -28,7 +28,7 @@ readingTime: true
 > 1. According to the French data protection authority (CNIL), no personal data or confidential information should be entered into a consumer generative AI service, and accounts created with personal email addresses should be avoided.
 > 2. According to OpenAI (pages checked on 30 November 2026), conversations from Free, Plus and Pro accounts may be used to train models by default, while data from ChatGPT Business, Enterprise, Edu and the API is excluded by default.
 > 3. For European users of the consumer services, the controller is OpenAI Ireland Limited, and data is processed outside Europe, including in the United States.
-> 4. The CNIL recommends an internal policy, user training, involving the DPO and an impact assessment where needed. Since 2 February 2025, the EU AI Act also requires a sufficient level of AI literacy among staff.
+> 4. The CNIL recommends an internal policy, user training, involving the DPO and an impact assessment where needed. Since 2 February 2025, the EU AI Act also requires measures to support AI literacy among staff.
 
 ## Why using ChatGPT at work raises a GDPR question
 
@@ -122,11 +122,11 @@ The **GDPR** applies as soon as personal data passes through the tool. Several p
 
 The CNIL recommends involving the data protection officer (DPO), working with the information security lead. It also advises setting up a contact point to report problems and running regular checks. Basic security measures still apply, as the [cybersecurity best practices for small businesses]({{< relref "small-business-cybersecurity-best-practices.md" >}}) explain.
 
-### Training staff: an AI Act obligation
+### Training staff: what the AI Act requires
 
-The EU Artificial Intelligence Act (AI Act, Regulation 2024/1689) entered into force on 1 August 2024. Its Article 4 has applied since 2 February 2025: providers and deployers of AI systems must take measures to ensure, to their best extent, a sufficient level of AI literacy among their staff.
+The EU Artificial Intelligence Act (AI Act, Regulation 2024/1689) entered into force on 1 August 2024. Its Article 4 has applied since 2 February 2025 and was amended in July 2026. Under the [version in force](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4), consulted on 28 December 2026, providers and deployers of AI systems must take measures to support the development of AI literacy among their staff. They are not required to guarantee a specific level for each individual.
 
-A business that gives its teams access to ChatGPT must therefore train them on how it works and its limits. The CNIL takes the same view and mentions, for example, mandatory training before access is granted.
+A business that gives its teams access to ChatGPT must therefore take measures to that end. The most direct one is to train them on how it works and its limits. The CNIL takes the same view and mentions, for example, mandatory training before access is granted.
 
 ## A 7-step method to roll out ChatGPT in a small business
 
@@ -173,6 +173,6 @@ Compliance does not depend on the tool alone but on how the business uses it. Op
 <details>
 <summary>Do businesses have to train staff on AI?</summary>
 
-Yes. Article 4 of the EU AI Act has applied since 2 February 2025: providers and deployers of AI systems, which includes a business that has its staff use an AI tool, must take measures to ensure a sufficient level of AI literacy. The CNIL also recommends training and raising awareness among users before giving them access.
+It must at least take measures to that end. Article 4 of the EU AI Act has applied since 2 February 2025: providers and deployers of AI systems, which includes a business that has its staff use an AI tool, must take measures to support the AI literacy of their staff. Since it was amended in July 2026, the text specifies that it does not require a guaranteed level for each individual. The CNIL also recommends training and raising awareness among users before giving them access.
 
 </details>
