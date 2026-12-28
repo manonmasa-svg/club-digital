@@ -2,7 +2,7 @@
 title: "Which AI assistant should a business choose?"
 translationKey: "best-ai-assistant-business"
 date: 2026-12-04T08:00:00+01:00
-lastmod: 2026-12-04T08:00:00+01:00
+lastmod: 2026-12-28T14:15:00+01:00
 description: "Best AI assistant for business: ChatGPT Business, Copilot, Gemini and Mistral Vibe compared on pricing, data use and integrations."
 categories: ["Comparisons"]
 tags: ["AI assistant", "generative AI", "ChatGPT", "Copilot", "Gemini", "Mistral"]
@@ -147,7 +147,7 @@ The third criterion is automation. AI assistants can fit into chains of tasks be
 2. **Start from the suite already in place**: Microsoft 365, Google Workspace, or a mix of tools.
 3. **Check data use** for the chosen plan: training by default, hosting, data processing agreement.
 4. **Calculate the annual cost** per user, separating promotional prices, prices with or without VAT, and usage-based billing.
-5. **Test with a small group** before rolling out, then train users, an obligation under Article 4 of the EU AI Act since 2 February 2025.
+5. **Test with a small group** before rolling out, then train users, one way to meet Article 4 of the EU AI Act, which has required measures to support AI literacy since 2 February 2025.
 
 These assistants are online software sold by subscription: the model is explained in the guide [What is SaaS software?]({{< relref "what-is-saas-software.md" >}}).
 

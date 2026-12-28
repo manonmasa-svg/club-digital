@@ -2,7 +2,7 @@
 title: "Quel assistant IA choisir pour son entreprise ?"
 translationKey: "best-ai-assistant-business"
 date: 2026-12-04T08:00:00+01:00
-lastmod: 2026-12-04T08:00:00+01:00
+lastmod: 2026-12-28T14:15:00+01:00
 description: "Assistant IA pour entreprise : ChatGPT Business, Copilot, Gemini et Mistral Vibe comparés sur les prix, les données et les usages."
 categories: ["Comparatifs"]
 tags: ["assistant IA", "IA générative", "ChatGPT", "Copilot", "Gemini", "Mistral"]
@@ -147,7 +147,7 @@ Le troisième critère est l'automatisation. Les assistants IA peuvent s'insére
 2. **Partir de la suite déjà en place** : Microsoft 365, Google Workspace, ou un ensemble d'outils variés.
 3. **Vérifier l'usage des données** de l'offre choisie : entraînement par défaut, hébergement, avenant sur le traitement des données.
 4. **Calculer le coût annuel** par utilisateur, en distinguant prix promotionnel, prix HT ou TTC et facturation à l'usage.
-5. **Tester avec un petit groupe** avant de généraliser, puis former les utilisateurs, une obligation prévue par l'article 4 du règlement européen sur l'IA depuis le 2 février 2025.
+5. **Tester avec un petit groupe** avant de généraliser, puis former les utilisateurs, une façon de répondre à l'article 4 du règlement européen sur l'IA, qui demande depuis le 2 février 2025 des mesures en faveur de la maîtrise de l'IA.
 
 Ces assistants sont des logiciels en ligne facturés par abonnement : leur modèle est expliqué dans le guide [Qu'est-ce qu'un logiciel SaaS ?]({{< relref "logiciel-saas-definition.md" >}}).
 
