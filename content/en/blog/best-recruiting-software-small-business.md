@@ -1,5 +1,5 @@
 ---
-title: "Which recruiting software should a small business choose?"
+title: "What is the best recruiting software for a small business?"
 translationKey: "recruiting-software"
 date: 2026-12-29T18:30:00+01:00
 lastmod: 2026-12-29T18:30:00+01:00
@@ -11,7 +11,7 @@ image: "/images/blog/logiciel-de-recrutement.jpg"
 imageAlt: "Smiling recruiter holding a clipboard, facing a candidate during an interview in a glass-walled office"
 imageCredit: "Photo: Vitaly Gariev, Unsplash (cropped)"
 faq:
-  - question: "Which recruiting software should a small business choose?"
+  - question: "What is the best recruiting software for a small business?"
     answer: "As of 29 December 2026, JOIN suits a small business that hires occasionally: €17 excluding VAT per active job per month on annual billing, with unlimited users. Taleez, priced by quote, is aimed at French companies hiring for around ten positions a year or more. Zoho Recruit costs €25 excluding VAT per recruiter per month on annual billing and suits a single recruiter. Breezy HR ($157 per month, billed annually) and Workable ($299 per month, billed annually) target higher volumes."
   - question: "What is an ATS?"
     answer: "ATS stands for applicant tracking system, another name for recruiting software. It publishes job ads, gathers applications in one place, tracks the progress of each candidate and keeps a record of exchanges between recruiters and hiring managers."
@@ -180,7 +180,7 @@ Interview scheduling deserves a test too. If the ATS has no slot booking, [appoi
 ## Frequently asked questions
 
 <details>
-<summary>Which recruiting software should a small business choose?</summary>
+<summary>What is the best recruiting software for a small business?</summary>
 
 As of 29 December 2026, JOIN suits a small business that hires occasionally: €17 excluding VAT per active job per month on annual billing, with unlimited users. Taleez, priced by quote, is aimed at French companies hiring for around ten positions a year or more. Zoho Recruit costs €25 excluding VAT per recruiter per month on annual billing and suits a single recruiter. Breezy HR ($157 per month, billed annually) and Workable ($299 per month, billed annually) target higher volumes.
 
