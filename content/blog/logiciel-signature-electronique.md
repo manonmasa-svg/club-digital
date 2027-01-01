@@ -2,7 +2,7 @@
 title: "Quel logiciel de signature électronique choisir ?"
 translationKey: "e-signature-software"
 date: 2026-12-15T21:08:00+01:00
-lastmod: 2026-12-15T21:08:00+01:00
+lastmod: 2027-01-01T14:07:33+01:00
 description: "Logiciel de signature électronique : Youtrust (ex-Yousign), Docusign, Adobe Acrobat et Dropbox Sign comparés sur les prix et l'eIDAS."
 categories: ["Comparatifs"]
 tags: ["signature électronique", "eIDAS", "Youtrust", "Yousign", "Docusign", "Adobe Acrobat"]
@@ -124,6 +124,14 @@ Dropbox Sign est l'outil de signature de Dropbox. Sa page de tarifs, consultée 
 La page annonce des demandes de signature illimitées, un essai gratuit de 30 jours et la conformité à SOC 2 Type II, ISO 27001, eIDAS et au RGPD, sans détailler les niveaux de signature disponibles.
 
 Le point fort de Dropbox Sign est l'absence de quota de signatures dès l'offre Essentials. La limite tient aux prix en dollars, qui varient avec le taux de change.
+
+## Autre solution à connaître : Certyneo
+
+<small>Lien sponsorisé</small>
+
+Certyneo est un éditeur français de signature électronique, qui indique héberger sa plateforme dans l'Union européenne. Au 1er janvier 2027, les [tarifs de Certyneo](https://certyneo.com/fr/pricing) comprennent une offre gratuite limitée à 2 enveloppes par mois. L'offre Personnel coûte 7 € HT par mois en annuel pour 25 enveloppes par mois, et l'offre Standard 16 € HT par mois en annuel pour 100 enveloppes par mois et 3 utilisateurs.
+
+La signature qualifiée est facturée à l'acte : 14,90 € HT avec les offres Gratuit et Personnel, 9,90 € HT à partir de l'offre Standard. Certyneo n'entre pas dans le classement ci-dessus, établi en décembre 2026.
 
 ## Analyse comparative : quel logiciel de signature selon l'entreprise
 
