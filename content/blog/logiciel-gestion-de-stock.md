@@ -2,7 +2,7 @@
 title: "Quel logiciel de gestion de stock choisir pour une PME ?"
 translationKey: "inventory-management-software"
 date: 2026-12-22T08:00:00+01:00
-lastmod: 2026-12-22T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de gestion de stock pour PME : Odoo, Zoho Inventory, Axonaut et Sortly comparés sur les prix, les entrepôts et les codes-barres."
 categories: ["Comparatifs"]
 tags: ["gestion de stock", "inventaire", "logiciel de stock", "Odoo", "Zoho Inventory", "PME"]
@@ -59,7 +59,7 @@ Le deuxième gain concerne la valorisation. La valeur du stock entre dans les co
 
 ## 1. Odoo : la gestion de stock la plus complète, gratuite en application seule
 
-Odoo est une suite de logiciels de gestion composée d'applications : ventes, CRM, facturation, comptabilité, inventaire, point de vente. Au 21 décembre 2026, sa [page de tarifs](https://www.odoo.com/fr_FR/pricing) affiche trois offres.
+Odoo est une suite de logiciels de gestion composée d'applications : ventes, CRM, facturation, comptabilité, inventaire, point de vente. Au 21 décembre 2026, sa page de tarifs affiche trois offres.
 
 | Offre Odoo | Annuel (par utilisateur et par mois) | Mensuel (par utilisateur et par mois) | Contenu relevé |
 |---|---|---|---|

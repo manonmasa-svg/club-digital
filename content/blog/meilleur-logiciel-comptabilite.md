@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de comptabilité ?"
 translationKey: "best-accounting-software"
 date: 2026-10-27
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur logiciel de comptabilité : Indy, Pennylane, Sage 50 et Tiime comparés : prix, déclarations et facture électronique."
 categories: ["Comparatifs"]
 tags: ["logiciel de comptabilité", "comparatif", "facture électronique", "TPE", "indépendants"]
@@ -67,7 +67,7 @@ Le lien entre facturation et comptabilité est étroit. Les critères propres à
 
 ## Indy : la comptabilité en autonomie, déclarations comprises
 
-Indy est un logiciel de comptabilité en ligne destiné aux indépendants et aux petites sociétés. Sa page de tarifs distingue quatre familles de statuts : entreprise individuelle, auto-entreprise, SCI et LMNP, et sociétés (SAS, SASU, SARL, EURL). Les prix changent selon le statut choisi. Le détail des offres est publié sur la [page de tarifs d'Indy](https://www.indy.fr/prix/).
+Indy est un logiciel de comptabilité en ligne destiné aux indépendants et aux petites sociétés. Sa page de tarifs distingue quatre familles de statuts : entreprise individuelle, auto-entreprise, SCI et LMNP, et sociétés (SAS, SASU, SARL, EURL). Les prix changent selon le statut choisi. Le détail des offres est publié sur la page de tarifs d'Indy.
 
 Pour les sociétés, l'offre **Autonomie** est celle qui le distingue dans ce comparatif. D'après le relevé du 27 octobre 2026, elle coûte 49 € HT par mois en engagement annuel (588 € HT par an), ou 59 € HT par mois sans engagement annuel. Elle annonce des déclarations automatisées (bilan, compte de résultat, TVA, CFE) et leur télétransmission.
 

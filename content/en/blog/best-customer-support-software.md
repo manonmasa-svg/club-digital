@@ -2,7 +2,7 @@
 title: "What is the best customer support software?"
 translationKey: "customer-support-software"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-18T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best customer support software: Crisp, Zendesk, Freshdesk and Zoho Desk compared on pricing, channels, AI and number of agents."
 categories: ["Comparisons"]
 tags: ["customer support", "customer service", "helpdesk", "Crisp", "Zendesk", "Freshdesk"]
@@ -59,7 +59,7 @@ Customer support tools also include a knowledge base, meaning help articles publ
 
 ## 1. Crisp: the team plan best suited to small businesses
 
-Crisp is customer support software built around chat and messaging. As of 17 December 2026, its [French pricing page](https://crisp.chat/fr/pricing/) shows prices in euros, per month and per workspace, with a set number of seats included.
+Crisp is customer support software built around chat and messaging. As of 17 December 2026, its French pricing page shows prices in euros, per month and per workspace, with a set number of seats included.
 
 | Crisp plan | Price (per month, per workspace) | Seats included | Content checked |
 |---|---|---|---|

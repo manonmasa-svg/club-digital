@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de recrutement pour une PME ?"
 translationKey: "recruiting-software"
 date: 2026-12-29T18:30:00+01:00
-lastmod: 2026-12-29T18:30:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de recrutement pour PME : JOIN, Taleez, Zoho Recruit, Breezy HR et Workable comparés sur les prix, les fonctions et le RGPD."
 categories: ["Comparatifs"]
 tags: ["logiciel de recrutement", "ATS", "recrutement", "RH", "RGPD", "JOIN"]
@@ -64,7 +64,7 @@ Le mode de calcul change davantage la facture que le prix affiché. Trois logiqu
 
 ## JOIN : un logiciel de recrutement payé à l'offre active
 
-[JOIN](https://join.com/fr/tarifs) est édité par la société suisse JOIN Solutions AG. Son site est disponible en français et ses tarifs sont en euros. Le principe est simple : l'entreprise paie selon le nombre d'offres ouvertes en même temps.
+JOIN est édité par la société suisse JOIN Solutions AG. Son site est disponible en français et ses tarifs sont en euros. Le principe est simple : l'entreprise paie selon le nombre d'offres ouvertes en même temps.
 
 | Offre JOIN | Annuel, par offre et par mois | Mensuel, par offre et par mois | Contenu principal |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "Microsoft 365 or Google Workspace: which suite to choose?"
 translationKey: "microsoft-365-vs-google-workspace"
 date: 2026-11-23T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Microsoft 365 vs Google Workspace: pricing, storage, apps and video calls compared to choose the right suite for a small business."
 categories: ["Comparisons"]
 tags: ["Microsoft 365", "Google Workspace", "office suite", "comparison", "small business"]
@@ -65,7 +65,7 @@ Their difference lies mainly in philosophy: Google Workspace was designed for th
 
 ## Google Workspace: the most economical online suite
 
-Google Workspace brings together Gmail, Calendar, Meet, Chat, Drive, Docs, Sheets and Slides. According to its pricing page, checked on 22 November 2026, three plans target businesses of up to 300 users. Details are on [Google Workspace's pricing page](https://workspace.google.com/pricing).
+Google Workspace brings together Gmail, Calendar, Meet, Chat, Drive, Docs, Sheets and Slides. According to its pricing page, checked on 22 November 2026, three plans target businesses of up to 300 users. Details are on Google Workspace's pricing page.
 
 | Google Workspace plan | Annual commitment | No commitment | Storage per person | Meet |
 |---|---|---|---|---|

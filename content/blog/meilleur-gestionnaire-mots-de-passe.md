@@ -2,7 +2,7 @@
 title: "Quel est le meilleur gestionnaire de mots de passe en entreprise ?"
 translationKey: "best-business-password-manager"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-11-05
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur gestionnaire de mots de passe en entreprise : Bitwarden, 1Password, Dashlane et Proton Pass comparés sur les prix et les données."
 categories: ["Comparatifs"]
 tags: ["gestionnaire de mots de passe", "comparatif", "cybersécurité", "TPE", "PME"]
@@ -73,7 +73,7 @@ Ces fonctions comptent surtout à deux moments : l'arrivée d'un salarié, pour 
 
 ## Bitwarden : l'open source avec un stockage possible en Europe
 
-Bitwarden est un gestionnaire de mots de passe dont la page de tarifs annonce une « sécurité open source » pour tous les comptes. Son aide indique deux régions de stockage, les États-Unis et l'Union européenne, choisies à la création du compte. Les offres sont détaillées sur la [page de tarifs entreprise de Bitwarden](https://bitwarden.com/fr-fr/pricing/business/).
+Bitwarden est un gestionnaire de mots de passe dont la page de tarifs annonce une « sécurité open source » pour tous les comptes. Son aide indique deux régions de stockage, les États-Unis et l'Union européenne, choisies à la création du compte. Les offres sont détaillées sur la page de tarifs entreprise de Bitwarden.
 
 D'après le relevé du 3 novembre 2026, l'offre Équipes coûte 4 $ par utilisateur et par mois, et l'offre Enterprise 6 $ par utilisateur et par mois, en facturation annuelle. Les prix sont affichés en dollars.
 

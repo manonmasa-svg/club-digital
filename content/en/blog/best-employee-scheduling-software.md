@@ -2,7 +2,7 @@
 title: "What is the best employee scheduling software?"
 translationKey: "employee-scheduling-software"
 date: 2026-12-24T08:00:00+01:00
-lastmod: 2026-12-24T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best employee scheduling software: Combo, Skello, Agendrix and Connecteam compared on pricing, French labour rules and payroll."
 categories: ["Comparisons"]
 tags: ["employee scheduling", "scheduling software", "working time", "time clock", "small business", "Combo"]
@@ -63,7 +63,7 @@ Two other rules directly affect schedules:
 
 ## Combo: scheduling with French rules in the entry plan
 
-[Combo](https://combohr.com/fr/nos-offres) is a French vendor based in Paris and Montpellier. Its website targets restaurants, bakeries, hotels, shops and pharmacies.
+Combo is a French vendor based in Paris and Montpellier. Its website targets restaurants, bakeries, hotels, shops and pharmacies.
 
 Pricing is calculated per site, with two main plans. **Time**, from €68 excl. VAT per month, covers scheduling, hours tracking and payroll preparation. **People**, from €89 excl. VAT, adds the HR features.
 

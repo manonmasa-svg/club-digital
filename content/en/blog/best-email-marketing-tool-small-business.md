@@ -2,7 +2,7 @@
 title: "What is the best email marketing tool for a small business?"
 translationKey: "best-email-marketing-tool"
 date: 2026-11-10T08:00:00+01:00
-lastmod: 2026-12-23T23:39:07+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best email marketing and automation tools for small businesses: Brevo, Mailchimp, ActiveCampaign and MailerLite compared on pricing."
 categories: ["Comparisons"]
 tags: ["email marketing", "marketing automation", "comparison", "small business", "newsletter"]
@@ -66,7 +66,7 @@ An email marketing tool does not replace a CRM: the difference is explained in t
 
 ## Brevo: the most complete email and automation tool to get started
 
-Brevo describes itself on its pricing page as a 100% French marketing platform. The tool combines email marketing, SMS, WhatsApp, marketing automation and transactional emails. Plan details are on [Brevo's pricing page](https://www.brevo.com/pricing/).
+Brevo describes itself on its pricing page as a 100% French marketing platform. The tool combines email marketing, SMS, WhatsApp, marketing automation and transactional emails. Plan details are on Brevo's pricing page.
 
 Its pricing model stands out from the other three: Brevo charges by the volume of emails sent, not by the number of contacts. A small business with a large list that sends little therefore does not pay for its contact base.
 

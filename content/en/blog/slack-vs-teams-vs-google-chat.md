@@ -2,7 +2,7 @@
 title: "Slack, Microsoft Teams or Google Chat: which team chat app to choose?"
 translationKey: "slack-teams-google-chat"
 date: 2026-11-11T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Team chat apps: Slack, Microsoft Teams and Google Chat compared on pricing, free plan, message history and integrations."
 categories: ["Productivity and Collaboration"]
 tags: ["team chat", "Slack", "Microsoft Teams", "Google Chat", "comparison"]
@@ -63,7 +63,7 @@ The three tools compared share the same basics: channels or discussion spaces, d
 
 ## Slack: the dedicated team chat app
 
-Slack is first and foremost a team chat app, built around discussion channels. It is the only one of the three tools not tied to an office suite: it connects to Microsoft and Google environments alike. Plan details are on [Slack's pricing page](https://slack.com/pricing).
+Slack is first and foremost a team chat app, built around discussion channels. It is the only one of the three tools not tied to an office suite: it connects to Microsoft and Google environments alike. Plan details are on Slack's pricing page.
 
 According to the check made on 9 November 2026 on Slack's French pricing page, Slack offers four plans. The free plan has no time limit. Pro costs €8.25 per user per month billed monthly, and Business+ €18. Both showed a 50% discount for 3 months at the time of the check, subject to Slack's terms. Enterprise+ costs €45 per user per month billed annually, through the sales team.
 

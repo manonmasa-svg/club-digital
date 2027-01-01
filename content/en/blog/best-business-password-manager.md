@@ -2,7 +2,7 @@
 title: "What is the best password manager for business?"
 translationKey: "best-business-password-manager"
 date: 2026-11-04T08:00:00+01:00
-lastmod: 2026-11-05
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best business password manager: Bitwarden, 1Password, Dashlane and Proton Pass compared on pricing and data location."
 categories: ["Comparisons"]
 tags: ["password manager", "comparison", "cybersecurity", "small business", "SME"]
@@ -73,7 +73,7 @@ These functions matter most at two moments: when a new employee arrives, to give
 
 ## Bitwarden: open source with possible storage in Europe
 
-Bitwarden is a password manager whose pricing page advertises "open-source security" for all accounts. Its help centre lists two storage regions, the United States and the European Union, chosen when the account is created. Plans are detailed on [Bitwarden's business pricing page](https://bitwarden.com/fr-fr/pricing/business/).
+Bitwarden is a password manager whose pricing page advertises "open-source security" for all accounts. Its help centre lists two storage regions, the United States and the European Union, chosen when the account is created. Plans are detailed on Bitwarden's business pricing page.
 
 According to the check made on 3 November 2026, the Teams plan costs $4 per user per month and the Enterprise plan $6 per user per month, billed annually. Prices are shown in dollars.
 

@@ -2,7 +2,7 @@
 title: "Quel est le meilleur antivirus pour une PME ?"
 translationKey: "best-antivirus-small-business"
 date: 2026-11-20T08:00:00+01:00
-lastmod: 2026-11-20T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur antivirus pour PME : ESET, Microsoft Defender for Business et Avast Business comparés sur les prix, les appareils et l'essai."
 categories: ["Comparatifs"]
 tags: ["antivirus", "comparatif", "cybersécurité", "PME", "TPE"]
@@ -62,7 +62,7 @@ Un antivirus n'est qu'une brique de la sécurité. Il complète les mesures pré
 
 ## ESET Small Business Security : la protection clé en main pour TPE
 
-ESET Small Business Security est présenté par l'éditeur comme une protection complète pour les TPE, de 1 à 25 appareils. Le détail figure sur la [page d'achat d'ESET](https://www.eset.com/fr/acheter/).
+ESET Small Business Security est présenté par l'éditeur comme une protection complète pour les TPE, de 1 à 25 appareils. Le détail figure sur la page d'achat d'ESET.
 
 D'après le relevé du 19 novembre 2026, l'offre pour 5 appareils et 1 an coûte 169,99 € TTC, affichée à 118,99 € TTC dans le cadre d'une promotion Black Friday, soit 9,92 € par mois selon la page. Le prix est indiqué comme valable pour un premier abonnement.
 

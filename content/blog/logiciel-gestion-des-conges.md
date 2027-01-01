@@ -2,7 +2,7 @@
 title: "Quel logiciel de gestion des congés choisir ?"
 translationKey: "leave-management-software"
 date: 2026-12-10T08:00:00+01:00
-lastmod: 2026-12-10T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de gestion des congés : Lucca, Eurécia, Factorial et absence.io comparés sur les prix, les compteurs et l'export en paie."
 categories: ["Comparatifs"]
 tags: ["gestion des congés", "logiciel RH", "absences", "RTT", "PME", "Lucca"]
@@ -71,7 +71,7 @@ Lucca est un éditeur de logiciels RH vendus module par module. Au 9 décembre 2
 | Engagement | Sans durée d'engagement, facturation selon le nombre d'utilisateurs actifs |
 | Essai | Démonstration sur demande |
 
-La [page produit de Lucca Absences](https://www.lucca.fr/conges-et-absences/) décrit le fonctionnement. Les salariés consultent leurs soldes de congés et de RTT et posent leurs demandes depuis un ordinateur ou un téléphone. Les managers consultent le planning de l'équipe et valident en un clic.
+La page produit de Lucca Absences décrit le fonctionnement. Les salariés consultent leurs soldes de congés et de RTT et posent leurs demandes depuis un ordinateur ou un téléphone. Les managers consultent le planning de l'équipe et valident en un clic.
 
 Les règles s'adaptent à la convention collective ou à l'accord de branche. Selon Lucca, l'outil gère l'ancienneté, le fractionnement, le compte épargne-temps, les congés en jours ouvrés, ouvrables, calendaires ou en heures, ainsi que la régularisation des droits en cas d'absence. Les arrêts maladie, les congés sans solde et les événements familiaux sont aussi suivis.
 

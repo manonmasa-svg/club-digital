@@ -2,7 +2,7 @@
 title: "What is the best recruiting software for a small business?"
 translationKey: "recruiting-software"
 date: 2026-12-29T18:30:00+01:00
-lastmod: 2026-12-29T18:30:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Recruiting software for small businesses: JOIN, Taleez, Zoho Recruit, Breezy HR and Workable compared on pricing, features and GDPR."
 categories: ["Comparisons"]
 tags: ["recruiting software", "applicant tracking system", "ATS", "hiring", "GDPR", "JOIN"]
@@ -64,7 +64,7 @@ The pricing basis affects the bill more than the headline price. Three approache
 
 ## JOIN: recruiting software priced per active job
 
-[JOIN](https://join.com/en/pricing) is published by the Swiss company JOIN Solutions AG. Prices are available in euros. The principle is simple: the business pays according to the number of jobs open at the same time.
+JOIN is published by the Swiss company JOIN Solutions AG. Prices are available in euros. The principle is simple: the business pays according to the number of jobs open at the same time.
 
 | JOIN plan | Annual, per job per month | Monthly, per job per month | Main content |
 |---|---|---|---|

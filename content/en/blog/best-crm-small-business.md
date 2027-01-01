@@ -2,7 +2,7 @@
 title: "What is the best CRM for a small business?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-12-21T21:12:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best CRM for a small business in France: Axonaut, HubSpot, Pipedrive and Sellsy compared on price, commitment and invoicing."
 categories: ["Comparisons"]
 tags: ["CRM", "comparison", "small business", "sales software", "e-invoicing"]
@@ -73,7 +73,7 @@ Criteria specific to invoicing are covered in the guide to choosing [invoicing s
 
 ## Axonaut: the all-in-one CRM for small businesses
 
-Axonaut is French management software that brings together CRM, quotes and invoices, accounting, cash flow, expenses, stock management, projects, HR and ticketing. Its pricing page states that all these features are included in the subscription, with no per-module payment. Details are on [Axonaut's pricing page](https://axonaut.com/tarifs).
+Axonaut is French management software that brings together CRM, quotes and invoices, accounting, cash flow, expenses, stock management, projects, HR and ticketing. Its pricing page states that all these features are included in the subscription, with no per-module payment. Details are on Axonaut's pricing page.
 
 The price depends only on the number of users. According to the pricing page checked on 21 December 2026 (updated by Axonaut on 2 December 2026), the small business plan (fewer than 10 employees) costs €97 excl. VAT per user per month with no commitment, and each additional user is charged the same price as the first. The monthly price per user drops with a commitment: €77.60 excl. VAT over 1 year, €67.90 excl. VAT over 2 years and €58.20 excl. VAT over 3 years. At the check on 28 October 2026, the page showed €30 per month per additional user.
 

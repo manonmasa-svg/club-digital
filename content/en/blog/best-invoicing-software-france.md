@@ -2,7 +2,7 @@
 title: "What is the best invoicing software in France?"
 translationKey: "best-invoicing-software"
 date: 2026-11-17T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best invoicing software in France: Abby, Evoliz and Henrri compared on pricing, e-invoicing and approved platform status."
 categories: ["Comparisons"]
 tags: ["invoicing software", "comparison", "e-invoicing", "small business", "freelancers"]
@@ -63,7 +63,7 @@ The other criteria remain the same: mandatory mentions, payment tracking, remind
 
 ## Abby: free invoicing software that is also an approved platform
 
-Abby is invoicing and management software designed for freelancers and small businesses, claiming more than 150,000 freelance users on its pricing page. It appears, under the name ABBY, on the [DGFiP approved platform list](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees) (in French, version updated on 16 November 2026). Plan details are on [Abby's pricing page](https://abby.fr/tarifs/) (in French).
+Abby is invoicing and management software designed for freelancers and small businesses, claiming more than 150,000 freelance users on its pricing page. It appears, under the name ABBY, on the [DGFiP approved platform list](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees) (in French, version updated on 16 November 2026). Plan details are on Abby's pricing page (in French).
 
 Abby shows four plans, at the same price for micro-businesses and companies:
 

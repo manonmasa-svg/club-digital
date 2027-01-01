@@ -2,7 +2,7 @@
 title: "What is the best online appointment booking software?"
 translationKey: "online-booking-software"
 date: 2026-12-11T09:46:00+01:00
-lastmod: 2026-12-11T09:46:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best appointment booking software: Calendly, Cal.com, Microsoft Bookings and Google Calendar compared on pricing and use cases."
 categories: ["Comparisons"]
 tags: ["appointment booking", "online scheduling", "Calendly", "Cal.com", "Microsoft Bookings", "Google Calendar"]
@@ -59,7 +59,7 @@ The second benefit is for sales teams. Meetings booked from a prospecting campai
 
 ## 1. Calendly: the most complete for sales teams
 
-Calendly is an online appointment booking tool. As of 11 December 2026, its [pricing page](https://calendly.com/fr/pricing) shows prices per seat, which can be displayed in euros, with up to 20% savings on annual billing. Only users who connect a calendar and host meetings need a seat: invitees do not.
+Calendly is an online appointment booking tool. As of 11 December 2026, its pricing page shows prices per seat, which can be displayed in euros, with up to 20% savings on annual billing. Only users who connect a calendar and host meetings need a seat: invitees do not.
 
 | Calendly plan | Annual (per seat per month) | Monthly | Content checked |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "What are the 10 best expense management software tools?"
 translationKey: "best-expense-management-software"
 date: 2026-11-27T08:00:00+01:00
-lastmod: 2026-11-27T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "The 10 best expense management software tools: Rydoo, Expensify, Lucca, Spendesk, Mooncard and 5 more compared on price and features."
 categories: ["Comparisons"]
 tags: ["expense management", "expense report software", "comparison", "small business", "business expenses"]
@@ -65,7 +65,7 @@ Expense reports then feed the accounts: the tools that receive them are presente
 
 ## 1. Rydoo: the expense specialist with a public price
 
-Rydoo is software dedicated to managing expense reports and supplier invoices. Its pricing page, checked on 24 November 2026, shows two self-service plans, from 5 users. Details are on [Rydoo's pricing page](https://www.rydoo.com/fr/tarifs/) (in French).
+Rydoo is software dedicated to managing expense reports and supplier invoices. Its pricing page, checked on 24 November 2026, shows two self-service plans, from 5 users. Details are on Rydoo's pricing page (in French).
 
 | Rydoo plan | Annual | Monthly | What it includes |
 |---|---|---|---|

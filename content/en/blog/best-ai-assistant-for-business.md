@@ -2,7 +2,7 @@
 title: "Which AI assistant should a business choose?"
 translationKey: "best-ai-assistant-business"
 date: 2026-12-04T08:00:00+01:00
-lastmod: 2026-12-28T14:15:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best AI assistant for business: ChatGPT Business, Copilot, Gemini and Mistral Vibe compared on pricing, data use and integrations."
 categories: ["Comparisons"]
 tags: ["AI assistant", "generative AI", "ChatGPT", "Copilot", "Gemini", "Mistral"]
@@ -59,7 +59,7 @@ The second difference is administration. A business plan makes it possible to op
 
 ## 1. ChatGPT Business: the most complete assistant, independent of the office suite
 
-ChatGPT Business is OpenAI's plan for teams. As of 3 December 2026, its [pricing page](https://chatgpt.com/fr-FR/pricing/) for France shows two seat types, which can be combined in the same workspace, for teams of 2 to 200 people.
+ChatGPT Business is OpenAI's plan for teams. As of 3 December 2026, its pricing page for France shows two seat types, which can be combined in the same workspace, for teams of 2 to 200 people.
 
 | ChatGPT Business seat | Annual billing | Monthly billing | Stated use |
 |---|---|---|---|

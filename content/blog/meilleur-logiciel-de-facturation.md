@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de facturation ?"
 translationKey: "best-invoicing-software"
 date: 2026-11-17T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur logiciel de facturation : Abby, Evoliz et Henrri comparés sur les prix, la facture électronique et la plateforme agréée."
 categories: ["Comparatifs"]
 tags: ["logiciel de facturation", "comparatif", "facture électronique", "TPE", "indépendants"]
@@ -63,7 +63,7 @@ Les autres critères restent les mêmes : mentions obligatoires, suivi des paiem
 
 ## Abby : le logiciel de facturation gratuit et plateforme agréée
 
-Abby est un logiciel de facturation et de gestion conçu pour les indépendants et les petites entreprises, qui revendique plus de 150 000 indépendants utilisateurs sur sa page de tarifs. Il figure, sous le nom ABBY, dans la [liste des plateformes agréées de la DGFiP](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees) (version modifiée le 16 novembre 2026). Le détail des offres figure sur la [page de tarifs d'Abby](https://abby.fr/tarifs/).
+Abby est un logiciel de facturation et de gestion conçu pour les indépendants et les petites entreprises, qui revendique plus de 150 000 indépendants utilisateurs sur sa page de tarifs. Il figure, sous le nom ABBY, dans la [liste des plateformes agréées de la DGFiP](https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees) (version modifiée le 16 novembre 2026). Le détail des offres figure sur la page de tarifs d'Abby.
 
 Abby affiche quatre offres, au même prix pour les micro-entreprises et les sociétés :
 

@@ -2,7 +2,7 @@
 title: "Quel logiciel de prise de rendez-vous en ligne choisir ?"
 translationKey: "online-booking-software"
 date: 2026-12-11T09:46:00+01:00
-lastmod: 2026-12-11T09:46:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de prise de rendez-vous en ligne : Calendly, Cal.com, Microsoft Bookings et Google Agenda comparés sur les prix et les usages."
 categories: ["Comparatifs"]
 tags: ["prise de rendez-vous", "agenda en ligne", "Calendly", "Cal.com", "Microsoft Bookings", "Google Agenda"]
@@ -59,7 +59,7 @@ Le deuxième gain concerne les équipes commerciales. Les rendez-vous pris depui
 
 ## 1. Calendly : le plus complet pour les équipes commerciales
 
-Calendly est un outil de prise de rendez-vous en ligne. Au 11 décembre 2026, sa [page de tarifs](https://calendly.com/fr/pricing) propose des prix par licence, affichables en euros, avec jusqu'à 20 % d'économie en facturation annuelle. Seuls les utilisateurs qui connectent un agenda et organisent des réunions ont besoin d'une licence : les invités n'en ont pas besoin.
+Calendly est un outil de prise de rendez-vous en ligne. Au 11 décembre 2026, sa page de tarifs propose des prix par licence, affichables en euros, avec jusqu'à 20 % d'économie en facturation annuelle. Seuls les utilisateurs qui connectent un agenda et organisent des réunions ont besoin d'une licence : les invités n'en ont pas besoin.
 
 | Offre Calendly | Annuel (par licence et par mois) | Mensuel | Contenu relevé |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "Which online bank is best for businesses?"
 translationKey: "best-online-business-bank"
 date: 2026-12-03T08:00:00+01:00
-lastmod: 2026-12-03T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Online business bank account in France: Qonto, Shine, Revolut Business and Memo Bank compared on fees, banking status and deposit guarantee."
 categories: ["Comparisons"]
 tags: ["online business bank", "business bank account", "neobank", "comparison", "small business"]
@@ -69,7 +69,7 @@ A **payment institution** does not take deposits in the banking sense. It must p
 
 Qonto is an online bank for professionals only. As of 2 December 2026, its legal notice states that Qonto SA is a credit institution licensed by the European Central Bank and supervised by the ACPR. Its pricing page states that deposits are covered by the FGDR up to €100,000 per depositor and per institution. Qonto says it has more than 750,000 customers.
 
-The plans are detailed on [Qonto's pricing page](https://qonto.com/fr/pricing). Monthly prices are based on an annual subscription, and Qonto states that monthly billing is available. Each plan includes a 1-month free trial.
+The plans are detailed on Qonto's pricing page. Monthly prices are based on an annual subscription, and Qonto states that monthly billing is available. Each plan includes a 1-month free trial.
 
 | Qonto plan | Price (excl. VAT per month, annual subscription) | Transfers included per month | Cards | Features checked |
 |---|---|---|---|---|

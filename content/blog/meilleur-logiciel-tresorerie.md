@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de trésorerie pour une PME ?"
 translationKey: "best-cash-flow-management-software"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-11-30T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur logiciel de trésorerie pour PME : Okimia, Agicap, Trezy et Qonto comparés sur les prix, les prévisions et les banques."
 categories: ["Comparatifs"]
 tags: ["trésorerie", "logiciel de trésorerie", "prévisionnel de trésorerie", "comparatif", "PME"]
@@ -62,7 +62,7 @@ Ce suivi s'appuie sur les factures émises : un outil de facturation fiable, com
 
 ## 1. Okimia : le prévisionnel complet au prix public
 
-Okimia est un logiciel de trésorerie pour TPE et PME. Au 28 novembre 2026, l'adresse fygr.io redirige vers okimia.com. Sa page de tarifs affiche trois offres, dont deux avec un prix public, détaillées sur la [page de tarifs d'Okimia](https://www.okimia.com/fr/tarifs).
+Okimia est un logiciel de trésorerie pour TPE et PME. Au 28 novembre 2026, l'adresse fygr.io redirige vers okimia.com. Sa page de tarifs affiche trois offres, dont deux avec un prix public, détaillées sur la page de tarifs d'Okimia.
 
 | Offre Okimia | Prix (HT, facturation annuelle) | Cible indiquée | Contenu relevé |
 |---|---|---|---|

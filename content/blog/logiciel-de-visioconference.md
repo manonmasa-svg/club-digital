@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel de visioconférence ?"
 translationKey: "video-conferencing-software"
 date: 2026-12-30T18:20:00+01:00
-lastmod: 2026-12-30T18:20:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de visioconférence : Teams, Google Meet, Zoom, kMeet, Whereby et Livestorm comparés sur les prix, les limites et le RGPD."
 categories: ["Comparatifs"]
 tags: ["logiciel de visioconférence", "visioconférence", "Microsoft Teams", "Google Meet", "Zoom", "télétravail"]
@@ -61,7 +61,7 @@ Whereby facture à l'hôte, c'est-à-dire à la personne qui organise. Une entre
 
 ## Microsoft Teams : le meilleur rapport entre prix et limites
 
-[Microsoft Teams Essentials](https://www.microsoft.com/fr-fr/microsoft-teams/compare-microsoft-teams-business-options) est l'offre centrée sur les réunions de Microsoft. À 3,50 € HT par utilisateur et par mois en paiement annuel, c'est l'abonnement par utilisateur le moins cher du comparatif.
+Microsoft Teams Essentials est l'offre centrée sur les réunions de Microsoft. À 3,50 € HT par utilisateur et par mois en paiement annuel, c'est l'abonnement par utilisateur le moins cher du comparatif.
 
 | Offre Microsoft avec Teams | Prix HT par utilisateur et par mois, paiement annuel | Participants | Contenu |
 |---|---|---|---|

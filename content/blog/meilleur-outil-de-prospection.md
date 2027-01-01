@@ -2,7 +2,7 @@
 title: "Quel est le meilleur outil de prospection ?"
 translationKey: "best-prospecting-tool"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-14T21:28:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur outil de prospection B2B : lemlist, La Growth Machine, Apollo et Waalaxy comparés sur les prix, les canaux et les données."
 categories: ["Comparatifs"]
 tags: ["prospection", "outil de prospection", "cold email", "LinkedIn", "lemlist", "Waalaxy"]
@@ -59,7 +59,7 @@ Il se distingue aussi d'un outil d'emailing. Une newsletter s'adresse à des con
 
 ## 1. lemlist : l'outil de prospection le plus complet
 
-lemlist est un outil de prospection par e-mail et multicanal édité par lempire. Au 8 décembre 2026, sa [page de tarifs](https://www.lemlist.com/fr/pricing) propose deux formules à prix public, avec une remise de 10 % en facturation trimestrielle et de 20 % en annuel.
+lemlist est un outil de prospection par e-mail et multicanal édité par lempire. Au 8 décembre 2026, sa page de tarifs propose deux formules à prix public, avec une remise de 10 % en facturation trimestrielle et de 20 % en annuel.
 
 | Formule lemlist | Mensuel | Annuel | Contenu relevé |
 |---|---|---|---|

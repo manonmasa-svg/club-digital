@@ -2,7 +2,7 @@
 title: "Which GDPR-compliant web analytics tool should you choose?"
 translationKey: "gdpr-web-analytics-tool"
 date: 2026-12-16T08:00:00+01:00
-lastmod: 2026-12-16T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "GDPR-compliant web analytics: Matomo, Plausible, Piano Analytics and Google Analytics compared on pricing, cookies and CNIL rules."
 categories: ["Comparisons"]
 tags: ["web analytics", "GDPR", "cookies", "Matomo", "Plausible", "Google Analytics"]
@@ -70,7 +70,7 @@ According to the CNIL, transfers to US organisations listed under this new frame
 
 ## 1. Matomo: the most complete European solution
 
-Matomo is a web analytics tool available in two versions: self-hosted on your own servers, or hosted by the vendor (Matomo Cloud). As of 15 December 2026, its [French pricing page](https://fr.matomo.org/pricing/) shows the following prices.
+Matomo is a web analytics tool available in two versions: self-hosted on your own servers, or hosted by the vendor (Matomo Cloud). As of 15 December 2026, its French pricing page shows the following prices.
 
 | Matomo version | Price checked | Content checked |
 |---|---|---|

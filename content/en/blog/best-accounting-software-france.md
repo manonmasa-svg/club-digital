@@ -2,7 +2,7 @@
 title: "What is the best accounting software in France?"
 translationKey: "best-accounting-software"
 date: 2026-10-27
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best accounting software in France: Indy, Pennylane, Sage 50 and Tiime compared on prices, tax filings and e-invoicing."
 categories: ["Comparisons"]
 tags: ["accounting software", "comparison", "e-invoicing", "small business", "freelancers"]
@@ -67,7 +67,7 @@ Invoicing and accounting are closely linked. Criteria specific to invoicing are 
 
 ## Indy: self-managed accounting, tax filings included
 
-Indy is online accounting software for freelancers and small companies in France. Its pricing page distinguishes four groups of legal status: sole proprietorship, auto-entrepreneur, SCI and LMNP, and companies (SAS, SASU, SARL, EURL). Prices vary with the status selected. Plan details are published on [Indy's pricing page](https://www.indy.fr/prix/).
+Indy is online accounting software for freelancers and small companies in France. Its pricing page distinguishes four groups of legal status: sole proprietorship, auto-entrepreneur, SCI and LMNP, and companies (SAS, SASU, SARL, EURL). Prices vary with the status selected. Plan details are published on Indy's pricing page.
 
 For companies, the **Autonomie** plan is what sets it apart in this comparison. According to the check made on 27 October 2026, it costs €49 excl. VAT per month on an annual commitment (€588 excl. VAT per year), or €59 excl. VAT per month without an annual commitment. It advertises automated filings (balance sheet, income statement, VAT, CFE) and their electronic submission.
 

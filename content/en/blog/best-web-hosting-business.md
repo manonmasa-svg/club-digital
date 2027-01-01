@@ -2,7 +2,7 @@
 title: "What is the best web host for a business website?"
 translationKey: "best-web-hosting-business"
 date: 2026-10-30T08:00:00+01:00
-lastmod: 2026-10-30T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best web hosting for a business: o2switch, OVHcloud, Hostinger and Infomaniak compared on price, renewal and server location."
 categories: ["Comparisons"]
 tags: ["web hosting", "comparison", "shared hosting", "website", "small business"]
@@ -77,7 +77,7 @@ Over several years, the ranking can reverse: a plan with a very low headline pri
 
 ## o2switch: unlimited hosting in French data centres
 
-o2switch is a French host that states, on its offer page, that it owns its data centres in France, in Clermont-Ferrand. All its plans include unlimited websites, databases, mailboxes, NVMe disk space and monthly traffic. Plans are detailed on [o2switch's hosting page](https://www.o2switch.fr/hebergement-illimite/).
+o2switch is a French host that states, on its offer page, that it owns its data centres in France, in Clermont-Ferrand. All its plans include unlimited websites, databases, mailboxes, NVMe disk space and monthly traffic. Plans are detailed on o2switch's hosting page.
 
 According to the check made on 29 October 2026, the range has three plans, billed annually. Grow costs €7 excl. VAT per month, or €84 excl. VAT per year, with no first-year discount. Cloud and Pro are shown with a first-year discount (€1.86 and €6.25 excl. VAT per month), then renewed at the usual rate, which the page shows struck through at €16 and €24 excl. VAT per month.
 

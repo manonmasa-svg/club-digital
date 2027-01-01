@@ -2,7 +2,7 @@
 title: "Quel logiciel de support client choisir ?"
 translationKey: "customer-support-software"
 date: 2026-12-18T08:00:00+01:00
-lastmod: 2026-12-18T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de support client : Crisp, Zendesk, Freshdesk et Zoho Desk comparés sur les prix, les canaux, l'IA et le nombre d'agents."
 categories: ["Comparatifs"]
 tags: ["support client", "service client", "helpdesk", "Crisp", "Zendesk", "Freshdesk"]
@@ -59,7 +59,7 @@ Les logiciels de support client intègrent aussi une base de connaissances, c'es
 
 ## 1. Crisp : le forfait d'équipe le plus adapté aux PME
 
-Crisp est un logiciel de support client centré sur le chat et la messagerie. Au 17 décembre 2026, sa [page de tarifs](https://crisp.chat/fr/pricing/) affiche des prix en euros, par mois et par espace de travail, avec un nombre de places inclus.
+Crisp est un logiciel de support client centré sur le chat et la messagerie. Au 17 décembre 2026, sa page de tarifs affiche des prix en euros, par mois et par espace de travail, avec un nombre de places inclus.
 
 | Offre Crisp | Prix (par mois, par espace de travail) | Places incluses | Contenu relevé |
 |---|---|---|---|

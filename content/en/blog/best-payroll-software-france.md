@@ -2,7 +2,7 @@
 title: "What is the best payroll software in France?"
 translationKey: "best-payroll-software"
 date: 2026-11-12T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best payroll software in France: PayFit, Sage Business Cloud Paie and EBP Paie compared on pricing, DSN filing and support."
 categories: ["Comparisons"]
 tags: ["payroll software", "comparison", "small business", "SME", "DSN"]
@@ -63,7 +63,7 @@ The most exposed filing is the DSN: it must be submitted every month by the 5th 
 
 ## PayFit: the payroll software that delegates payslip production
 
-PayFit presents itself as a payroll and HR service used by 22,000 businesses, according to its plans page. The distinctive point checked on 11 November 2026: payroll is "produced by our experts" and compliance is "guaranteed by Payfit". Plan details are on [PayFit's plans page](https://payfit.com/fr/nos-offres/) (in French).
+PayFit presents itself as a payroll and HR service used by 22,000 businesses, according to its plans page. The distinctive point checked on 11 November 2026: payroll is "produced by our experts" and compliance is "guaranteed by Payfit". Plan details are on PayFit's plans page (in French).
 
 The price combines a per-employee rate and a flat fee excluding VAT that depends on the company's headcount: €29 per month with no employees, €49 for 1 to 3 employees, €79 for 4 to 9, €99 for 10 to 15 and €129 for 16 to 24, plus €29 per additional establishment.
 

@@ -2,7 +2,7 @@
 title: "Quel outil de mesure d'audience conforme au RGPD choisir ?"
 translationKey: "gdpr-web-analytics-tool"
 date: 2026-12-16T08:00:00+01:00
-lastmod: 2026-12-16T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Outil de mesure d'audience RGPD : Matomo, Plausible, Piano Analytics et Google Analytics comparés sur les prix, les cookies et la CNIL."
 categories: ["Comparatifs"]
 tags: ["mesure d'audience", "RGPD", "cookies", "Matomo", "Plausible", "Google Analytics"]
@@ -70,7 +70,7 @@ Selon la CNIL, les transferts vers les organismes américains inscrits sur la li
 
 ## 1. Matomo : la solution européenne la plus complète
 
-Matomo est un outil de mesure d'audience disponible en deux versions : à installer sur ses propres serveurs, ou hébergé par l'éditeur (Matomo Cloud). Au 15 décembre 2026, sa [page de tarifs](https://fr.matomo.org/pricing/) affiche les prix suivants.
+Matomo est un outil de mesure d'audience disponible en deux versions : à installer sur ses propres serveurs, ou hébergé par l'éditeur (Matomo Cloud). Au 15 décembre 2026, sa page de tarifs affiche les prix suivants.
 
 | Version Matomo | Prix relevé | Contenu relevé |
 |---|---|---|

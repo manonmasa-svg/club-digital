@@ -2,7 +2,7 @@
 title: "What is the best leave management software?"
 translationKey: "leave-management-software"
 date: 2026-12-10T08:00:00+01:00
-lastmod: 2026-12-10T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best leave management software: Lucca, Eurécia, Factorial and absence.io compared on pricing, leave balances and payroll export."
 categories: ["Comparisons"]
 tags: ["leave management", "HR software", "absence management", "paid leave", "small business", "Lucca"]
@@ -71,7 +71,7 @@ Lucca is a vendor of HR software sold module by module. As of 9 December 2026, i
 | Commitment | No commitment period, billing based on the number of active users |
 | Trial | Demo on request |
 
-The [Lucca Absences product page](https://www.lucca.fr/conges-et-absences/) describes how it works. Employees check their paid leave and RTT balances and submit requests from a computer or phone. Managers view the team calendar and approve in one click.
+The Lucca Absences product page describes how it works. Employees check their paid leave and RTT balances and submit requests from a computer or phone. Managers view the team calendar and approve in one click.
 
 Rules adapt to the collective agreement or industry agreement. According to Lucca, the tool handles seniority, split leave, the time savings account, leave counted in working days, business days, calendar days or hours, and the adjustment of entitlements after an absence. Sick leave, unpaid leave and family events are tracked too.
 

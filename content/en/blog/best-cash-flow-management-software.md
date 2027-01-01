@@ -2,7 +2,7 @@
 title: "What is the best cash flow management software for SMEs?"
 translationKey: "best-cash-flow-management-software"
 date: 2026-11-30T08:00:00+01:00
-lastmod: 2026-11-30T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best cash flow management software for SMEs: Okimia, Agicap, Trezy and Qonto compared on pricing, forecasting and banks."
 categories: ["Comparisons"]
 tags: ["cash flow", "cash flow management software", "cash flow forecasting", "comparison", "SME"]
@@ -62,7 +62,7 @@ This tracking relies on the invoices issued: a reliable tool, such as those in t
 
 ## 1. Okimia: complete forecasting at a public price
 
-Okimia is cash flow software for small and medium-sized businesses. As of 28 November 2026, the fygr.io address redirects to okimia.com. Its pricing page shows three plans, two of them with a public price, detailed on [Okimia's pricing page](https://www.okimia.com/fr/tarifs).
+Okimia is cash flow software for small and medium-sized businesses. As of 28 November 2026, the fygr.io address redirects to okimia.com. Its pricing page shows three plans, two of them with a public price, detailed on Okimia's pricing page.
 
 | Okimia plan | Price (excl. VAT, billed annually) | Stated target | Content checked |
 |---|---|---|---|

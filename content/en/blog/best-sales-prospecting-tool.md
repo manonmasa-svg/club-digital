@@ -2,7 +2,7 @@
 title: "What is the best sales prospecting tool?"
 translationKey: "best-prospecting-tool"
 date: 2026-12-09T08:00:00+01:00
-lastmod: 2026-12-14T21:28:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best B2B sales prospecting tool: lemlist, La Growth Machine, Apollo and Waalaxy compared on pricing, channels and contact data."
 categories: ["Comparisons"]
 tags: ["prospecting", "sales prospecting tool", "cold email", "LinkedIn", "lemlist", "Waalaxy"]
@@ -59,7 +59,7 @@ It is also different from an email marketing tool. A newsletter targets subscrib
 
 ## 1. lemlist: the most complete prospecting tool
 
-lemlist is an email and multichannel prospecting tool published by lempire. As of 8 December 2026, its [pricing page](https://www.lemlist.com/fr/pricing) for France offers two plans with public prices, with a 10% discount on quarterly billing and 20% on annual billing.
+lemlist is an email and multichannel prospecting tool published by lempire. As of 8 December 2026, its pricing page for France offers two plans with public prices, with a 10% discount on quarterly billing and 20% on annual billing.
 
 | lemlist plan | Monthly | Annual | Content checked |
 |---|---|---|---|

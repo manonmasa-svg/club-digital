@@ -2,7 +2,7 @@
 title: "Quel est le meilleur outil de gestion de projet ?"
 translationKey: "best-project-management-tool"
 date: 2026-11-19T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur outil de gestion de projet : Asana, Trello, monday.com et Notion comparés sur les prix, l'offre gratuite et les vues Gantt."
 categories: ["Comparatifs"]
 tags: ["gestion de projet", "comparatif", "productivité", "PME", "collaboration"]
@@ -63,7 +63,7 @@ Les quatre outils comparés partagent le même socle : tâches, responsables, é
 
 ## Asana : l'outil de gestion de projet le plus complet dès l'offre d'entrée
 
-Asana est un outil de gestion du travail conçu pour suivre des projets en équipe. Sa page de tarifs, relevée le 16 novembre 2026, affiche une offre gratuite et trois offres payantes. Le détail figure sur la [page de tarifs d'Asana](https://asana.com/fr/pricing).
+Asana est un outil de gestion du travail conçu pour suivre des projets en équipe. Sa page de tarifs, relevée le 16 novembre 2026, affiche une offre gratuite et trois offres payantes. Le détail figure sur la page de tarifs d'Asana.
 
 | Offre Asana | Annuel | Mensuel | Ce qu'elle apporte |
 |---|---|---|---|

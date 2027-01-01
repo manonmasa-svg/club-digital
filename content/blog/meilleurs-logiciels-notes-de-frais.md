@@ -2,7 +2,7 @@
 title: "Quels sont les 10 meilleurs logiciels de notes de frais ?"
 translationKey: "best-expense-management-software"
 date: 2026-11-27T08:00:00+01:00
-lastmod: 2026-11-27T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Les 10 meilleurs logiciels de notes de frais : Rydoo, Expensify, Lucca, Spendesk, Mooncard et 5 autres comparés sur prix et fonctions."
 categories: ["Comparatifs"]
 tags: ["notes de frais", "logiciel de notes de frais", "comparatif", "PME", "dépenses professionnelles"]
@@ -65,7 +65,7 @@ Les notes de frais rejoignent ensuite la comptabilité : les outils qui la reço
 
 ## 1. Rydoo : le spécialiste des notes de frais au prix public
 
-Rydoo est un logiciel dédié à la gestion des notes de frais et des factures fournisseurs. Sa page de tarifs, relevée le 24 novembre 2026, affiche deux offres en libre-service, à partir de 5 utilisateurs. Le détail figure sur la [page de tarifs de Rydoo](https://www.rydoo.com/fr/tarifs/).
+Rydoo est un logiciel dédié à la gestion des notes de frais et des factures fournisseurs. Sa page de tarifs, relevée le 24 novembre 2026, affiche deux offres en libre-service, à partir de 5 utilisateurs. Le détail figure sur la page de tarifs de Rydoo.
 
 | Offre Rydoo | Annuel | Mensuel | Ce qu'elle comprend |
 |---|---|---|---|

@@ -2,7 +2,7 @@
 title: "Zapier, Make or n8n: which automation tool to choose?"
 translationKey: "zapier-make-n8n"
 date: 2026-10-28T08:00:00+01:00
-lastmod: 2026-10-28T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Zapier vs Make vs n8n: prices, billing units, data hosting and code compared to choose the right automation tool."
 categories: ["AI and Automation"]
 tags: ["Zapier", "Make", "n8n", "automation", "no-code", "comparison"]
@@ -80,7 +80,7 @@ This calculation illustrates the logic of each unit. It does not replace an esti
 
 ## n8n: open automation, hosted in Europe or on your own server
 
-n8n is a workflow automation tool that stands out for its two distribution modes: a cloud service run by the vendor, and a **Community edition** you install on your own server. The documentation states that without a licence key, n8n runs as this free edition. Plans and conditions are detailed on [n8n's pricing page](https://n8n.io/pricing/).
+n8n is a workflow automation tool that stands out for its two distribution modes: a cloud service run by the vendor, and a **Community edition** you install on your own server. The documentation states that without a licence key, n8n runs as this free edition. Plans and conditions are detailed on n8n's pricing page.
 
 For cloud plans, the pricing page states that data is stored in the European Union, on servers located in Frankfurt, Germany. When self-hosted, data stays wherever the business installs n8n.
 

@@ -2,7 +2,7 @@
 title: "What is the best HR software for a small business?"
 translationKey: "best-hr-software"
 date: 2026-11-24T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best HR software for a small business in France: Lucca, Eurécia, Factorial and PayFit compared on pricing, modules and commitment."
 categories: ["Comparisons"]
 tags: ["HR software", "HRIS", "comparison", "small business", "leave management"]
@@ -62,7 +62,7 @@ The two complement each other: absences recorded in the HR software feed payroll
 
 ## Lucca: modular HR software with no commitment
 
-Lucca offers around fifteen HR and administrative solutions, grouped into families: employee records, time and activities, talent, compensation and benefits, business expenses. Details are on [Lucca's pricing page](https://www.lucca.fr/tarifs/) (in French).
+Lucca offers around fifteen HR and administrative solutions, grouped into families: employee records, time and activities, talent, compensation and benefits, business expenses. Details are on Lucca's pricing page (in French).
 
 Its pricing page, checked on 23 November 2026, publishes an indicative price per module for companies with more than 100 employees. A tailored quote is offered for other sizes.
 

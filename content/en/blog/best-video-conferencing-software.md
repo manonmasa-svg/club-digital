@@ -2,7 +2,7 @@
 title: "What is the best video conferencing software?"
 translationKey: "video-conferencing-software"
 date: 2026-12-30T18:20:00+01:00
-lastmod: 2026-12-30T18:20:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Video conferencing software: Teams, Google Meet, Zoom, kMeet, Whereby and Livestorm compared on pricing, limits and GDPR."
 categories: ["Comparisons"]
 tags: ["video conferencing software", "video meetings", "Microsoft Teams", "Google Meet", "Zoom", "remote work"]
@@ -61,7 +61,7 @@ Whereby charges per host, meaning the person who organises. A company with 20 em
 
 ## Microsoft Teams: the best balance of price and limits
 
-[Microsoft Teams Essentials](https://www.microsoft.com/fr-fr/microsoft-teams/compare-microsoft-teams-business-options) is Microsoft's meeting-focused plan. At €3.50 excluding VAT per user per month billed annually, it is the cheapest per-user subscription in this comparison.
+Microsoft Teams Essentials is Microsoft's meeting-focused plan. At €3.50 excluding VAT per user per month billed annually, it is the cheapest per-user subscription in this comparison.
 
 | Microsoft plan with Teams | Price excl. VAT per user per month, billed annually | Participants | Content |
 |---|---|---|---|

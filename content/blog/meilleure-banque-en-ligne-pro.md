@@ -2,7 +2,7 @@
 title: "Quelle banque en ligne pour les professionnels ?"
 translationKey: "best-online-business-bank"
 date: 2026-12-03T08:00:00+01:00
-lastmod: 2026-12-03T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Banque en ligne pro : Qonto, Shine, Revolut Business et Memo Bank comparés sur les tarifs, le statut bancaire et la garantie des dépôts."
 categories: ["Comparatifs"]
 tags: ["banque en ligne pro", "compte professionnel", "néobanque", "comparatif", "TPE", "PME"]
@@ -69,7 +69,7 @@ Un **établissement de paiement** ne reçoit pas de dépôts au sens bancaire. I
 
 Qonto est une banque en ligne réservée aux professionnels. Au 2 décembre 2026, ses mentions légales indiquent que Qonto SA est un établissement de crédit agréé par la Banque centrale européenne et supervisé par l'ACPR. Sa page de tarifs précise que les dépôts sont couverts par le FGDR à hauteur de 100 000 € par déposant et par établissement. Qonto annonce plus de 750 000 clients.
 
-Les forfaits sont détaillés sur la [page de tarifs de Qonto](https://qonto.com/fr/pricing). Les prix mensuels sont donnés sur la base d'un abonnement annuel, et Qonto précise qu'une facturation mensuelle est disponible. Chaque forfait comprend 1 mois d'essai gratuit.
+Les forfaits sont détaillés sur la page de tarifs de Qonto. Les prix mensuels sont donnés sur la base d'un abonnement annuel, et Qonto précise qu'une facturation mensuelle est disponible. Chaque forfait comprend 1 mois d'essai gratuit.
 
 | Forfait Qonto | Prix (HT par mois, abonnement annuel) | Virements inclus par mois | Cartes | Contenu relevé |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 title: "What is the best project management tool?"
 translationKey: "best-project-management-tool"
 date: 2026-11-19T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best project management tool: Asana, Trello, monday.com and Notion compared on pricing, free plans and Gantt views."
 categories: ["Comparisons"]
 tags: ["project management", "comparison", "productivity", "small business", "collaboration"]
@@ -63,7 +63,7 @@ The four tools compared share the same basics: tasks, owners, deadlines, list or
 
 ## Asana: the most complete project management tool from the entry plan
 
-Asana is a work management tool designed to track team projects. Its pricing page, checked on 16 November 2026, shows a free plan and three paid plans. Details are on [Asana's pricing page](https://asana.com/pricing).
+Asana is a work management tool designed to track team projects. Its pricing page, checked on 16 November 2026, shows a free plan and three paid plans. Details are on Asana's pricing page.
 
 | Asana plan | Annual | Monthly | What it brings |
 |---|---|---|---|

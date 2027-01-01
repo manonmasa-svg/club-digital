@@ -2,7 +2,7 @@
 title: "Quel est le meilleur logiciel RH pour une PME ?"
 translationKey: "best-hr-software"
 date: 2026-11-24T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur logiciel RH pour PME : Lucca, Eurécia, Factorial et PayFit comparés sur les prix, les modules et l'engagement."
 categories: ["Comparatifs"]
 tags: ["logiciel RH", "SIRH", "comparatif", "PME", "congés"]
@@ -62,7 +62,7 @@ Les deux se complètent : les absences saisies dans le logiciel RH alimentent le
 
 ## Lucca : le logiciel RH modulaire et sans engagement
 
-Lucca propose une quinzaine de solutions RH et administratives, regroupées en familles : dossier collaborateurs, temps et activités, talent, rémunération et avantages, dépenses professionnelles. Le détail figure sur la [page de tarifs de Lucca](https://www.lucca.fr/tarifs/).
+Lucca propose une quinzaine de solutions RH et administratives, regroupées en familles : dossier collaborateurs, temps et activités, talent, rémunération et avantages, dépenses professionnelles. Le détail figure sur la page de tarifs de Lucca.
 
 Sa page de tarifs, relevée le 23 novembre 2026, publie un prix indicatif par module, pour les entreprises de plus de 100 collaborateurs. Un devis sur mesure est proposé pour les autres tailles.
 

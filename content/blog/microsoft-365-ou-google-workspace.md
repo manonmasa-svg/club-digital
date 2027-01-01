@@ -2,7 +2,7 @@
 title: "Microsoft 365 ou Google Workspace : quelle suite choisir ?"
 translationKey: "microsoft-365-vs-google-workspace"
 date: 2026-11-23T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Microsoft 365 ou Google Workspace : prix, stockage, applications et visioconférence comparés pour choisir la suite d'une PME."
 categories: ["Comparatifs"]
 tags: ["Microsoft 365", "Google Workspace", "suite bureautique", "comparatif", "PME"]
@@ -65,7 +65,7 @@ Leur différence tient surtout à la philosophie : Google Workspace a été pens
 
 ## Google Workspace : la suite en ligne la plus économique
 
-Google Workspace réunit Gmail, Agenda, Meet, Chat, Drive, Docs, Sheets et Slides. D'après sa page de tarifs, relevée le 22 novembre 2026, trois forfaits visent les PME jusqu'à 300 utilisateurs. Le détail figure sur la [page de tarifs de Google Workspace](https://workspace.google.com/pricing?hl=fr).
+Google Workspace réunit Gmail, Agenda, Meet, Chat, Drive, Docs, Sheets et Slides. D'après sa page de tarifs, relevée le 22 novembre 2026, trois forfaits visent les PME jusqu'à 300 utilisateurs. Le détail figure sur la page de tarifs de Google Workspace.
 
 | Forfait Google Workspace | Engagement annuel | Sans engagement | Stockage par personne | Meet |
 |---|---|---|---|---|

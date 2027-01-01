@@ -2,7 +2,7 @@
 title: "Quel est le meilleur CRM pour une petite entreprise ?"
 translationKey: "best-crm-small-business"
 date: 2026-10-29T08:00:00+01:00
-lastmod: 2026-12-21T21:12:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Meilleur CRM pour petite entreprise : Axonaut, HubSpot, Pipedrive et Sellsy comparés sur les prix, l'engagement et la facturation."
 categories: ["Comparatifs"]
 tags: ["CRM", "comparatif", "TPE", "logiciel commercial", "facture électronique"]
@@ -73,7 +73,7 @@ Les critères propres à la facturation sont détaillés dans le guide pour choi
 
 ## Axonaut : le CRM tout-en-un pour TPE
 
-Axonaut est un logiciel de gestion français qui réunit le CRM, les devis et factures, la comptabilité, la trésorerie, les dépenses, la gestion de stock, les projets, les RH et le ticketing. Sa page de tarifs indique que toutes ces fonctions sont incluses dans l'abonnement, sans paiement au module. Le détail figure sur la [page de tarifs d'Axonaut](https://axonaut.com/tarifs).
+Axonaut est un logiciel de gestion français qui réunit le CRM, les devis et factures, la comptabilité, la trésorerie, les dépenses, la gestion de stock, les projets, les RH et le ticketing. Sa page de tarifs indique que toutes ces fonctions sont incluses dans l'abonnement, sans paiement au module. Le détail figure sur la page de tarifs d'Axonaut.
 
 Le prix dépend uniquement du nombre d'utilisateurs. D'après la page de tarifs vérifiée le 21 décembre 2026 (mise à jour par Axonaut le 2 décembre 2026), l'offre TPE (moins de 10 salariés) coûte 97 € HT par mois et par utilisateur sans engagement, et chaque utilisateur supplémentaire est facturé au même prix que le premier. Le prix mensuel par utilisateur descend avec un engagement : 77,60 € HT sur 1 an, 67,90 € HT sur 2 ans et 58,20 € HT sur 3 ans. Lors du relevé du 28 octobre 2026, la page indiquait 30 € par mois par utilisateur supplémentaire.
 

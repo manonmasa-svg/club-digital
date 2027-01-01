@@ -2,7 +2,7 @@
 title: "Slack, Microsoft Teams ou Google Chat : quelle messagerie d'équipe choisir ?"
 translationKey: "slack-teams-google-chat"
 date: 2026-11-11T08:00:00+01:00
-lastmod: 2026-11-28
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Messagerie d'équipe : Slack, Microsoft Teams et Google Chat comparés sur les prix, l'offre gratuite, l'historique et les intégrations."
 categories: ["Productivité et Collaboration"]
 tags: ["messagerie d'équipe", "Slack", "Microsoft Teams", "Google Chat", "comparatif"]
@@ -63,7 +63,7 @@ Les trois outils comparés partagent le même socle : des canaux ou espaces de d
 
 ## Slack : la messagerie d'équipe spécialisée
 
-Slack est d'abord une messagerie d'équipe, conçue autour des canaux de discussion. C'est le seul des trois outils qui n'est pas lié à une suite bureautique : il se connecte aux environnements Microsoft comme Google. Le détail des offres figure sur la [page de tarifs de Slack](https://slack.com/intl/fr-fr/pricing).
+Slack est d'abord une messagerie d'équipe, conçue autour des canaux de discussion. C'est le seul des trois outils qui n'est pas lié à une suite bureautique : il se connecte aux environnements Microsoft comme Google. Le détail des offres figure sur la page de tarifs de Slack.
 
 D'après le relevé du 9 novembre 2026, Slack propose quatre offres. L'offre gratuite est sans limite de durée. Pro coûte 8,25 € par utilisateur et par mois en paiement mensuel, et Business+ 18 €. Les deux affichaient une remise de 50 % pendant 3 mois lors du relevé, selon les conditions générales de Slack. Enterprise+ coûte 45 € par utilisateur et par mois en paiement annuel, sur contact commercial.
 

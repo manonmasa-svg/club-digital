@@ -2,7 +2,7 @@
 title: "What is the best antivirus for a small business?"
 translationKey: "best-antivirus-small-business"
 date: 2026-11-20T08:00:00+01:00
-lastmod: 2026-11-20T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best antivirus for a small business: ESET, Microsoft Defender for Business and Avast Business compared on pricing, devices and trials."
 categories: ["Comparisons"]
 tags: ["antivirus", "comparison", "cybersecurity", "small business", "endpoint security"]
@@ -62,7 +62,7 @@ Antivirus is only one layer of security. It complements the measures covered in 
 
 ## ESET Small Business Security: turnkey protection for very small businesses
 
-ESET presents Small Business Security as complete protection for very small businesses, from 1 to 25 devices. Details are on [ESET's purchase page](https://www.eset.com/fr/acheter/) (in French).
+ESET presents Small Business Security as complete protection for very small businesses, from 1 to 25 devices. Details are on ESET's purchase page (in French).
 
 According to the check made on 19 November 2026, the plan for 5 devices and 1 year costs €169.99 incl. VAT, shown at €118.99 incl. VAT as part of a Black Friday promotion, or €9.92 per month according to the page. The price is stated as valid for a first subscription.
 

@@ -2,7 +2,7 @@
 title: "What is the best inventory software for a small business?"
 translationKey: "inventory-management-software"
 date: 2026-12-22T08:00:00+01:00
-lastmod: 2026-12-22T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Best inventory management software for small businesses: Odoo, Zoho Inventory, Axonaut and Sortly compared on pricing and features."
 categories: ["Comparisons"]
 tags: ["inventory management", "stock control", "inventory software", "Odoo", "Zoho Inventory", "small business"]
@@ -59,7 +59,7 @@ The second benefit is valuation. Stock value goes into the company's accounts, u
 
 ## 1. Odoo: the most complete inventory tool, free as a single app
 
-Odoo is a business software suite made of apps: sales, CRM, invoicing, accounting, inventory, point of sale. As of 21 December 2026, its [French pricing page](https://www.odoo.com/fr_FR/pricing) shows three plans.
+Odoo is a business software suite made of apps: sales, CRM, invoicing, accounting, inventory, point of sale. As of 21 December 2026, its French pricing page shows three plans.
 
 | Odoo plan | Annual (per user per month) | Monthly (per user per month) | Content checked |
 |---|---|---|---|

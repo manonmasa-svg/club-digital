@@ -2,7 +2,7 @@
 title: "Quel logiciel de planning du personnel choisir ?"
 translationKey: "employee-scheduling-software"
 date: 2026-12-24T08:00:00+01:00
-lastmod: 2026-12-24T08:00:00+01:00
+lastmod: 2027-01-01T14:17:14+01:00
 description: "Logiciel de planning du personnel : Combo, Skello, Agendrix et Connecteam comparés sur les prix, les alertes légales et la paie."
 categories: ["Comparatifs"]
 tags: ["planning du personnel", "logiciel de planning", "temps de travail", "pointeuse", "PME", "Combo"]
@@ -63,7 +63,7 @@ Deux autres règles pèsent directement sur les plannings :
 
 ## Combo : le planning avec les règles françaises dès l'offre de base
 
-[Combo](https://combohr.com/fr/nos-offres) est un éditeur français installé à Paris et à Montpellier. Son site cible les restaurants, les boulangeries, les hôtels, les commerces et les pharmacies.
+Combo est un éditeur français installé à Paris et à Montpellier. Son site cible les restaurants, les boulangeries, les hôtels, les commerces et les pharmacies.
 
 Son prix se calcule par établissement, avec deux offres principales. **Time**, à partir de 68 € HT par mois, couvre le planning, le suivi des heures et la préparation de la paie. **People**, à partir de 89 € HT, ajoute la partie RH.
 
