@@ -2,7 +2,7 @@
 title: "Quel logiciel de signature électronique choisir ?"
 translationKey: "e-signature-software"
 date: 2026-12-15T21:08:00+01:00
-lastmod: 2027-01-01T14:10:59+01:00
+lastmod: 2027-01-01T14:13:32+01:00
 description: "Logiciel de signature électronique : Youtrust (ex-Yousign), Docusign, Adobe Acrobat et Dropbox Sign comparés sur les prix et l'eIDAS."
 categories: ["Comparatifs"]
 tags: ["signature électronique", "eIDAS", "Youtrust", "Yousign", "Docusign", "Adobe Acrobat"]
@@ -63,7 +63,7 @@ Le niveau qualifié n'est pas nécessaire pour la plupart des documents commerci
 
 Yousign a pris le nom de Youtrust. Selon la page de l'éditeur consacrée à ce changement, la dénomination sociale change à partir de mi-mai 2026, le site a migré en juillet 2026, et l'application migrera progressivement à horizon 2027. L'éditeur indique que les tarifs et les contrats des clients existants ne changent pas.
 
-Au 15 décembre 2026, la [page de tarifs de Youtrust](https://youtrust.com/fr-fr/prix-application) affiche quatre offres, avec deux mois offerts en facturation annuelle.
+Au 15 décembre 2026, la page de tarifs de Youtrust affiche quatre offres, avec deux mois offerts en facturation annuelle.
 
 | Offre Youtrust | Annuel (HT, par mois) | Mensuel (HT, par mois) | Contenu relevé |
 |---|---|---|---|

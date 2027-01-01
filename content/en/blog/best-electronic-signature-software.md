@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "e-signature-software"
 date: 2026-12-15T21:08:00+01:00
-lastmod: 2027-01-01T14:10:59+01:00
+lastmod: 2027-01-01T14:13:32+01:00
 description: "Best e-signature software: Youtrust (formerly Yousign), Docusign, Adobe Acrobat and Dropbox Sign compared on pricing and eIDAS."
 categories: ["Comparisons"]
 tags: ["electronic signature", "eIDAS", "Youtrust", "Yousign", "Docusign", "Adobe Acrobat"]
@@ -63,7 +63,7 @@ The qualified level is not needed for most commercial documents. It is justified
 
 Yousign has been renamed Youtrust. According to the vendor's page about the change, the company name changes from mid-May 2026, the website moved in July 2026, and the app will migrate gradually by 2027. The vendor states that prices and contracts for existing customers do not change.
 
-As of 15 December 2026, [Youtrust's pricing page](https://youtrust.com/fr-fr/prix-application) shows four plans, with two months free on annual billing.
+As of 15 December 2026, Youtrust's pricing page shows four plans, with two months free on annual billing.
 
 | Youtrust plan | Annual (excl. VAT, per month) | Monthly (excl. VAT, per month) | Content checked |
 |---|---|---|---|
