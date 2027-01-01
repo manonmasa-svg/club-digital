@@ -2,7 +2,7 @@
 title: "What is the best electronic signature software?"
 translationKey: "e-signature-software"
 date: 2026-12-15T21:08:00+01:00
-lastmod: 2026-12-15T21:08:00+01:00
+lastmod: 2027-01-01T14:10:59+01:00
 description: "Best e-signature software: Youtrust (formerly Yousign), Docusign, Adobe Acrobat and Dropbox Sign compared on pricing and eIDAS."
 categories: ["Comparisons"]
 tags: ["electronic signature", "eIDAS", "Youtrust", "Yousign", "Docusign", "Adobe Acrobat"]
@@ -124,6 +124,14 @@ Dropbox Sign is Dropbox's signature tool. Its pricing page, checked on 15 Decemb
 The page advertises unlimited signature requests, a 30-day free trial and compliance with SOC 2 Type II, ISO 27001, eIDAS and the GDPR, without detailing the signature levels available.
 
 Dropbox Sign's strength is having no signature quota from the Essentials plan. The limitation is dollar pricing, which varies with the exchange rate.
+
+## Another solution to know: Certyneo
+
+<small>Sponsored link</small>
+
+Certyneo is a French electronic signature vendor that states its platform is hosted in the European Union. As of 1 January 2027, [Certyneo pricing](https://certyneo.com/en/pricing) includes a free plan limited to 2 envelopes per month. The Personal plan costs €7 excluding VAT per month billed annually for 25 envelopes per month, and the Standard plan €16 excluding VAT per month billed annually for 100 envelopes per month and 3 users.
+
+Qualified signatures are charged individually: €14.90 excluding VAT on the Free and Personal plans, €9.90 from the Standard plan upwards.
 
 ## Comparative analysis: which signature software for which business
 
